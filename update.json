@@ -1,16 +1,16 @@
 {
-  "version": "3.13.106",
-  "title": "Orrery 3.13.106",
-  "notes": "After an RSS or profile mutation, the follow-up home refresh now supersedes an older pending home load instead of being dropped. The fresh source list appears immediately, and the late older response cannot replace it. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:34:09Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.106",
-  "sha256": "99c05950105e98cb7532fd7cac995964bc19bcd94cfe32f6b9ce5fa277d2a06f",
+  "version": "3.13.107",
+  "title": "Orrery 3.13.107",
+  "notes": "Daily-brief save/less feedback is now single-flight for the current edition: pending buttons are disabled, duplicate clicks are ignored, and a newly fetched brief or restored backup retires older pending feedback so late replies cannot update the new edition, learned counter or toast. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:39:30Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.107",
+  "sha256": "cfb24886b4206afb2688a98e6afe671505239e9cfbe149c03de3e29461a4b4c3",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.106.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.106/Orrery-Setup-3.13.106.exe",
-      "size": 89028015,
-      "sha256": "99c05950105e98cb7532fd7cac995964bc19bcd94cfe32f6b9ce5fa277d2a06f"
+      "name": "Orrery-Setup-3.13.107.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.107/Orrery-Setup-3.13.107.exe",
+      "size": 89028234,
+      "sha256": "cfb24886b4206afb2688a98e6afe671505239e9cfbe149c03de3e29461a4b4c3"
     }
   ]
 }
