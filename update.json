@@ -1,16 +1,16 @@
 {
-  "version": "3.13.69",
-  "title": "Orrery 3.13.69",
-  "notes": "A failed Stop request in local-model Q&A is now ignored after its generation finishes or a newer turn starts. If Stop fails while the same request is still active, a later successful answer clears the temporary error.",
-  "publishedAt": "2026-12-31T15:58:08Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.69",
-  "sha256": "def36630efd39263311f7ae8600003b7013b37e9a2ab9a1670bfb43b98f88c42",
+  "version": "3.13.70",
+  "title": "Orrery 3.13.70",
+  "notes": "Skill Studio now isolates list searches, opened skill details, draft rendering and error replies from newer selections. Closing the studio or switching workshop ignores late responses, and reusable skills remain local deterministic drafts that are not executed or sent automatically.",
+  "publishedAt": "2026-12-31T16:03:31Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.70",
+  "sha256": "19934ec9b798468e60ac36ceef6c7f93cf0af6513e9c500dcac083254c13a1fa",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.69.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.69/Orrery-Setup-3.13.69.exe",
-      "size": 89016732,
-      "sha256": "def36630efd39263311f7ae8600003b7013b37e9a2ab9a1670bfb43b98f88c42"
+      "name": "Orrery-Setup-3.13.70.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.70/Orrery-Setup-3.13.70.exe",
+      "size": 89017037,
+      "sha256": "19934ec9b798468e60ac36ceef6c7f93cf0af6513e9c500dcac083254c13a1fa"
     }
   ]
 }
