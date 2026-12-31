@@ -1,16 +1,16 @@
 {
-  "version": "3.13.83",
-  "title": "Orrery 3.13.83",
-  "notes": "Explicit conversation opens and New chat now share a selection sequence. A late conv_get or conv_new reply can no longer replace a newer selection, attach a stale draft or model selection, toast a stale error, or clear a newer loading indicator. Background replies for other threads keep their saved-message behavior. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T18:34:20Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.83",
-  "sha256": "fbff83f8966972922516b9f5cd87dc5885fa3eef410b028fa6d9ceac6d86a53e",
+  "version": "3.13.84",
+  "title": "Orrery 3.13.84",
+  "notes": "Fetching the current daily brief now carries an edition request sequence. A completed encrypted-backup restore retires an in-flight daily brief: a late reply can no longer replace the restored edition, overwrite the digest saved-note guard, start a refresh over the restored view, leave a loading indicator, or show a stale failure. A fresh brief requested after restore still applies. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T18:43:29Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.84",
+  "sha256": "8b35f4fc6e083e5fc59ffc322da21de6e29e9d62530cbad7c6b61c6681d3a2e8",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.83.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.83/Orrery-Setup-3.13.83.exe",
-      "size": 89025759,
-      "sha256": "fbff83f8966972922516b9f5cd87dc5885fa3eef410b028fa6d9ceac6d86a53e"
+      "name": "Orrery-Setup-3.13.84.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.84/Orrery-Setup-3.13.84.exe",
+      "size": 89025848,
+      "sha256": "8b35f4fc6e083e5fc59ffc322da21de6e29e9d62530cbad7c6b61c6681d3a2e8"
     }
   ]
 }
