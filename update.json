@@ -1,16 +1,16 @@
 {
-  "version": "3.13.72",
-  "title": "Orrery 3.13.72",
-  "notes": "Document archive and local encrypted snapshot listings now isolate each request. Late responses or errors from an older read cannot overwrite a newer view, hide a newly created snapshot, resurrect a deleted one, or clear a newer loading state. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T16:20:01Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.72",
-  "sha256": "23cf0d3a23684b8b06ce5cf8fb46c1290e7e254f14086bdc73a251670724476e",
+  "version": "3.13.73",
+  "title": "Orrery 3.13.73",
+  "notes": "Clearing the media studio or switching image/video kind now invalidates pending brief enhancements and exports. Late replies cannot resurrect cleared output, overwrite a newer build, add a stale error, or trigger a late storyboard download after Clear. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T16:25:16Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.73",
+  "sha256": "583ba53a9bbd86e6e97760bb1af07d6aa2cfcd5813b10f19de527863510bff0c",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.72.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.72/Orrery-Setup-3.13.72.exe",
-      "size": 89017299,
-      "sha256": "23cf0d3a23684b8b06ce5cf8fb46c1290e7e254f14086bdc73a251670724476e"
+      "name": "Orrery-Setup-3.13.73.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.73/Orrery-Setup-3.13.73.exe",
+      "size": 89017395,
+      "sha256": "583ba53a9bbd86e6e97760bb1af07d6aa2cfcd5813b10f19de527863510bff0c"
     }
   ]
 }
