@@ -1,16 +1,16 @@
 {
-  "version": "3.13.122",
-  "title": "Orrery 3.13.122",
-  "notes": "Leaving the notes library now retires a pending Markdown export immediately. Reopening the library allows a fresh export without waiting for the abandoned request, an older reply cannot overwrite the clipboard, announce success, or clear the new export lock, and the fresh export still writes and toasts normally. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:38:17Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.122",
-  "sha256": "be125973145e1b12d4bd87061b259273f9357104d03092e7b818104c786dbe36",
+  "version": "3.13.123",
+  "title": "Orrery 3.13.123",
+  "notes": "Citation coverage audit results now stay bound to the exact draft that was checked. Editing the reviewed answer or source list clears the old pass/review panel and stale error while preserving the new text; late success or failure responses for a changed draft remain discarded. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T23:43:45Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.123",
+  "sha256": "225f29d54bb1eeaf602b4fd0b21f30c1e666ac70d500468448d08816f139b95f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.122.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.122/Orrery-Setup-3.13.122.exe",
-      "size": 89029231,
-      "sha256": "be125973145e1b12d4bd87061b259273f9357104d03092e7b818104c786dbe36"
+      "name": "Orrery-Setup-3.13.123.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.123/Orrery-Setup-3.13.123.exe",
+      "size": 89029266,
+      "sha256": "225f29d54bb1eeaf602b4fd0b21f30c1e666ac70d500468448d08816f139b95f"
     }
   ]
 }
