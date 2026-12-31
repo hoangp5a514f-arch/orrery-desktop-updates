@@ -1,16 +1,16 @@
 {
-  "version": "3.13.67",
-  "title": "Orrery 3.13.67",
-  "notes": "Keeps late local-model answer clipboard results bound to the original answer, question turn and conversation. A success cannot mark a newer turn as copied and a failure cannot leave an error after Clear.",
-  "publishedAt": "2026-12-31T15:31:35Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.67",
-  "sha256": "35e59d4764bf1ddbd529bd624791ead350f5aa417186037a201e6061249975c7",
+  "version": "3.13.68",
+  "title": "Orrery 3.13.68",
+  "notes": "Local-model answers turned into note drafts now keep an appendix of the valid sources they actually cited, with safe http(s) links and room reserved inside the 20,000-character draft limit.",
+  "publishedAt": "2026-12-31T15:46:52Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.68",
+  "sha256": "897376451d35d09c327411ae2611e033fdf1dd6517d01a37fe124915c19f0506",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.67.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.67/Orrery-Setup-3.13.67.exe",
-      "size": 89016358,
-      "sha256": "35e59d4764bf1ddbd529bd624791ead350f5aa417186037a201e6061249975c7"
+      "name": "Orrery-Setup-3.13.68.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.68/Orrery-Setup-3.13.68.exe",
+      "size": 89016776,
+      "sha256": "897376451d35d09c327411ae2611e033fdf1dd6517d01a37fe124915c19f0506"
     }
   ]
 }
