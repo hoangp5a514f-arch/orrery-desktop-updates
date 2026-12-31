@@ -1,16 +1,16 @@
 {
-  "version": "3.13.97",
-  "title": "Orrery 3.13.97",
-  "notes": "Citation coverage answer and source drafts are now view-state backed, so unrelated refreshes keep typed text. Editing a draft while an audit is pending retires the late reply: it cannot attach an old result or error to the newer text, while the newer draft survives completion. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:33:14Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.97",
-  "sha256": "32f3462bc53b54905ae3ee8401f1514a02801cf4a368c9fcd6856b56a07ea880",
+  "version": "3.13.98",
+  "title": "Orrery 3.13.98",
+  "notes": "Custom search-engine name and URL templates are now view-state backed and survive rerenders; invalid attempts keep both drafts for correction, and a successful add clears them. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:38:10Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.98",
+  "sha256": "15dfde2813be7bf60e7e6a442084134de39c098e65a4ed3f20e193c79ff20a79",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.97.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.97/Orrery-Setup-3.13.97.exe",
-      "size": 89027375,
-      "sha256": "32f3462bc53b54905ae3ee8401f1514a02801cf4a368c9fcd6856b56a07ea880"
+      "name": "Orrery-Setup-3.13.98.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.98/Orrery-Setup-3.13.98.exe",
+      "size": 89027370,
+      "sha256": "15dfde2813be7bf60e7e6a442084134de39c098e65a4ed3f20e193c79ff20a79"
     }
   ]
 }
