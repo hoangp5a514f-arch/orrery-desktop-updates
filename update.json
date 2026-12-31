@@ -1,16 +1,16 @@
 {
-  "version": "3.13.112",
-  "title": "Orrery 3.13.112",
-  "notes": "Saving a daily brief as a local note is now bound to its own save generation. When a newer brief save is pending, a late success or failure from an older brief save can no longer complete, bind the note id to, or fail the newer edition. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T22:22:44Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.112",
-  "sha256": "bc50c3ae52851be88c31239d2ebd63e4bfa65dc2bb81f5333a87a7bca750a9fa",
+  "version": "3.13.113",
+  "title": "Orrery 3.13.113",
+  "notes": "Copying the daily brief is now single-flight with an explicit pending state and four-language copying label. A second click is ignored while pending, and an older clipboard write that settles after a new edition copy starts cannot clear the newer pending flag or mark the newer edition copied/failed. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T22:32:54Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.113",
+  "sha256": "d9054fe0b175356bb3b07ca96128eb76a5f6bf5dbb1a081a4259bf8a02e080d8",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.112.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.112/Orrery-Setup-3.13.112.exe",
-      "size": 89028549,
-      "sha256": "bc50c3ae52851be88c31239d2ebd63e4bfa65dc2bb81f5333a87a7bca750a9fa"
+      "name": "Orrery-Setup-3.13.113.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.113/Orrery-Setup-3.13.113.exe",
+      "size": 89028555,
+      "sha256": "d9054fe0b175356bb3b07ca96128eb76a5f6bf5dbb1a081a4259bf8a02e080d8"
     }
   ]
 }
