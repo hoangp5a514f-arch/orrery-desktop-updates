@@ -1,16 +1,16 @@
 {
-  "version": "3.13.115",
-  "title": "Orrery 3.13.115",
-  "notes": "Copying a local-model answer is now single-flight and bound to the current conversation generation. The copy buttons show a pending progress label and ignore duplicate clicks, Clear or a new question releases the pending controls for the new thread, and a late clipboard settlement from an older write cannot clear the newer pending state or attach an error to it. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T22:45:55Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.115",
-  "sha256": "a5e537b7d8d8e22bc1fe45fb03863ebcbbf9205946867c6880f060e625f9a734",
+  "version": "3.13.116",
+  "title": "Orrery 3.13.116",
+  "notes": "Closing the notes library while its opening saved-item list is pending now releases the loading indicator, retires that visit, and prevents the old opening flow from continuing into a notes read or writing results and errors into the closed panel. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T22:57:24Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.116",
+  "sha256": "1658d9e176bd817c97bb59e430fba475690033b87a3ab0be735604e8c5c869e2",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.115.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.115/Orrery-Setup-3.13.115.exe",
-      "size": 89028768,
-      "sha256": "a5e537b7d8d8e22bc1fe45fb03863ebcbbf9205946867c6880f060e625f9a734"
+      "name": "Orrery-Setup-3.13.116.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.116/Orrery-Setup-3.13.116.exe",
+      "size": 89028752,
+      "sha256": "1658d9e176bd817c97bb59e430fba475690033b87a3ab0be735604e8c5c869e2"
     }
   ]
 }
