@@ -1,16 +1,16 @@
 {
-  "version": "3.13.121",
-  "title": "Orrery 3.13.121",
-  "notes": "Rapid automatic-update preference changes in the update center now serialize around the latest choice. A quick off-then-on toggle is no longer dropped while the first save is pending, the final choice is persisted and shown in the checkbox, and a stale response cannot overwrite it. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:33:22Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.121",
-  "sha256": "f5b549ead3e222b025b7b867e41f210c0dcbb809a2d80265e9ee0034e9e9b044",
+  "version": "3.13.122",
+  "title": "Orrery 3.13.122",
+  "notes": "Leaving the notes library now retires a pending Markdown export immediately. Reopening the library allows a fresh export without waiting for the abandoned request, an older reply cannot overwrite the clipboard, announce success, or clear the new export lock, and the fresh export still writes and toasts normally. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T23:38:17Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.122",
+  "sha256": "be125973145e1b12d4bd87061b259273f9357104d03092e7b818104c786dbe36",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.121.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.121/Orrery-Setup-3.13.121.exe",
-      "size": 89029201,
-      "sha256": "f5b549ead3e222b025b7b867e41f210c0dcbb809a2d80265e9ee0034e9e9b044"
+      "name": "Orrery-Setup-3.13.122.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.122/Orrery-Setup-3.13.122.exe",
+      "size": 89029231,
+      "sha256": "be125973145e1b12d4bd87061b259273f9357104d03092e7b818104c786dbe36"
     }
   ]
 }
