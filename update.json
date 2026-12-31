@@ -1,16 +1,16 @@
 {
-  "version": "3.13.79",
-  "title": "Orrery 3.13.79",
-  "notes": "Explicit encrypted portable backups now include validated user-authored local skills, report their count in the vault summary, and restore them with legacy-snapshot compatibility, malformed-skill rejection, and encrypted safety-snapshot recovery. This remains a manual local/WebDAV snapshot flow, not automatic backup, cloud sync, or key recovery; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T17:31:46Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.79",
-  "sha256": "c25c0884149b189ccf3e833a4dcbf25bdf63c29cc32d2674b6defe08d95fc68f",
+  "version": "3.13.80",
+  "title": "Orrery 3.13.80",
+  "notes": "Skill studio now supports explicit local JSON export and import of user-authored skills. Import validates the entire file before writing, adds only fresh non-colliding local IDs, never overwrites existing or built-in skills, enforces the local cap, and never executes templates. This is local file transfer only, not cloud sync or model execution; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T17:42:06Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.80",
+  "sha256": "dafb4465081c652385d2fed2414a03f38b04e96f6520d67319c70d10b9d4fcb0",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.79.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.79/Orrery-Setup-3.13.79.exe",
-      "size": 89021843,
-      "sha256": "c25c0884149b189ccf3e833a4dcbf25bdf63c29cc32d2674b6defe08d95fc68f"
+      "name": "Orrery-Setup-3.13.80.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.80/Orrery-Setup-3.13.80.exe",
+      "size": 89023485,
+      "sha256": "dafb4465081c652385d2fed2414a03f38b04e96f6520d67319c70d10b9d4fcb0"
     }
   ]
 }
