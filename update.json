@@ -1,0 +1,16 @@
+{
+  "version": "3.13.63",
+  "title": "Orrery 3.13.63",
+  "notes": "Adds a fixed static-manifest fallback when the public GitHub Releases API is rate-limited or unavailable. Built-in installer size and SHA-256 verification remain required.",
+  "publishedAt": "2026-12-31T15:00:26Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.63",
+  "sha256": "62516df676452dc8749c1aa1a067ff9bf405b6eecf459a3c2fe81db61c4998aa",
+  "downloads": [
+    {
+      "name": "Orrery-Setup-3.13.63.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.63/Orrery-Setup-3.13.63.exe",
+      "size": 89015803,
+      "sha256": "62516df676452dc8749c1aa1a067ff9bf405b6eecf459a3c2fe81db61c4998aa"
+    }
+  ]
+}
