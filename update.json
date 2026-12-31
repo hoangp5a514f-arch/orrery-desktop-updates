@@ -1,16 +1,16 @@
 {
-  "version": "3.13.105",
-  "title": "Orrery 3.13.105",
-  "notes": "Editing the search query draft now retires displayed local and web result groups and in-flight search replies immediately, before the next search is submitted, releasing loading states and resetting trace/receipt copy state. Same-query local and web searches still coexist. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:29:33Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.105",
-  "sha256": "f36ebf07e9e9af646974f6e7dbc501ace82dfbea6700fd8b5f584afda08fbe56",
+  "version": "3.13.106",
+  "title": "Orrery 3.13.106",
+  "notes": "After an RSS or profile mutation, the follow-up home refresh now supersedes an older pending home load instead of being dropped. The fresh source list appears immediately, and the late older response cannot replace it. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:34:09Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.106",
+  "sha256": "99c05950105e98cb7532fd7cac995964bc19bcd94cfe32f6b9ce5fa277d2a06f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.105.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.105/Orrery-Setup-3.13.105.exe",
-      "size": 89028009,
-      "sha256": "f36ebf07e9e9af646974f6e7dbc501ace82dfbea6700fd8b5f584afda08fbe56"
+      "name": "Orrery-Setup-3.13.106.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.106/Orrery-Setup-3.13.106.exe",
+      "size": 89028015,
+      "sha256": "99c05950105e98cb7532fd7cac995964bc19bcd94cfe32f6b9ce5fa277d2a06f"
     }
   ]
 }
