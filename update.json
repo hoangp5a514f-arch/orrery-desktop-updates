@@ -1,16 +1,16 @@
 {
-  "version": "3.13.93",
-  "title": "Orrery 3.13.93",
-  "notes": "Markdown note import preview and confirmation now stay bound to the open notes library and its import generation. Closing the library retires pending previews, releases the busy indicator, and preserves pasted text for a fresh preview; a late confirmation after reopening refreshes the notes list without overwriting a newer draft or preview, showing stale feedback, or clearing newer busy state. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:04:57Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.93",
-  "sha256": "af0535db3f1418dc2eca7ea80475c296e8257cb399673266f1cad1cfb4bfd25d",
+  "version": "3.13.94",
+  "title": "Orrery 3.13.94",
+  "notes": "Saved-library item removal is now single-flight and bound to the open library visit. Repeat clicks are ignored and remove buttons are disabled while pending; closing the library releases the state, and a late reply cannot show a stale toast, start a duplicate list refresh, or clear a newer pending removal. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:09:26Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.94",
+  "sha256": "25b83271f47f6a67dd4cb11b9b4d455403aed77c8861754da7176687802bb74f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.93.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.93/Orrery-Setup-3.13.93.exe",
-      "size": 89026951,
-      "sha256": "af0535db3f1418dc2eca7ea80475c296e8257cb399673266f1cad1cfb4bfd25d"
+      "name": "Orrery-Setup-3.13.94.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.94/Orrery-Setup-3.13.94.exe",
+      "size": 89027016,
+      "sha256": "25b83271f47f6a67dd4cb11b9b4d455403aed77c8861754da7176687802bb74f"
     }
   ]
 }
