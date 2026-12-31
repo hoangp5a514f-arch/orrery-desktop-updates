@@ -1,16 +1,16 @@
 {
-  "version": "3.13.92",
-  "title": "Orrery 3.13.92",
-  "notes": "Document archive save and remove now stay bound to the open document reader and its archive generation. Closing the reader releases the pending indicator and retires older feedback; a late save or removal cannot overwrite a newer archive list, start its follow-up listing, show a stale toast/error, or clear a newer pending listing. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T19:57:44Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.92",
-  "sha256": "b2f9d137f48c02ba17599cd2a6474d146073b0c6d757578133a1af844354e4cc",
+  "version": "3.13.93",
+  "title": "Orrery 3.13.93",
+  "notes": "Markdown note import preview and confirmation now stay bound to the open notes library and its import generation. Closing the library retires pending previews, releases the busy indicator, and preserves pasted text for a fresh preview; a late confirmation after reopening refreshes the notes list without overwriting a newer draft or preview, showing stale feedback, or clearing newer busy state. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:04:57Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.93",
+  "sha256": "af0535db3f1418dc2eca7ea80475c296e8257cb399673266f1cad1cfb4bfd25d",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.92.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.92/Orrery-Setup-3.13.92.exe",
-      "size": 89026624,
-      "sha256": "b2f9d137f48c02ba17599cd2a6474d146073b0c6d757578133a1af844354e4cc"
+      "name": "Orrery-Setup-3.13.93.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.93/Orrery-Setup-3.13.93.exe",
+      "size": 89026951,
+      "sha256": "af0535db3f1418dc2eca7ea80475c296e8257cb399673266f1cad1cfb4bfd25d"
     }
   ]
 }
