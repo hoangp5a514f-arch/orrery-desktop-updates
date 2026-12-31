@@ -1,16 +1,16 @@
 {
-  "version": "3.13.68",
-  "title": "Orrery 3.13.68",
-  "notes": "Local-model answers turned into note drafts now keep an appendix of the valid sources they actually cited, with safe http(s) links and room reserved inside the 20,000-character draft limit.",
-  "publishedAt": "2026-12-31T15:46:52Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.68",
-  "sha256": "897376451d35d09c327411ae2611e033fdf1dd6517d01a37fe124915c19f0506",
+  "version": "3.13.69",
+  "title": "Orrery 3.13.69",
+  "notes": "A failed Stop request in local-model Q&A is now ignored after its generation finishes or a newer turn starts. If Stop fails while the same request is still active, a later successful answer clears the temporary error.",
+  "publishedAt": "2026-12-31T15:58:08Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.69",
+  "sha256": "def36630efd39263311f7ae8600003b7013b37e9a2ab9a1670bfb43b98f88c42",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.68.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.68/Orrery-Setup-3.13.68.exe",
-      "size": 89016776,
-      "sha256": "897376451d35d09c327411ae2611e033fdf1dd6517d01a37fe124915c19f0506"
+      "name": "Orrery-Setup-3.13.69.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.69/Orrery-Setup-3.13.69.exe",
+      "size": 89016732,
+      "sha256": "def36630efd39263311f7ae8600003b7013b37e9a2ab9a1670bfb43b98f88c42"
     }
   ]
 }
