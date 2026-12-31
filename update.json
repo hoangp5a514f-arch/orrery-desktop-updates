@@ -1,16 +1,16 @@
 {
-  "version": "3.13.89",
-  "title": "Orrery 3.13.89",
-  "notes": "Rendered skill-prompt and offline media-brief clipboard feedback now belongs to the draft that started it. Closing the inspector, rendering another draft, clearing the brief, or switching the view while a clipboard write is pending no longer shows a late toast or error; both copy actions are single-flight. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T19:35:06Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.89",
-  "sha256": "34833ccadc2ba817d494f177d41894c14a2f0798c8d5937380aae551952b353b",
+  "version": "3.13.90",
+  "title": "Orrery 3.13.90",
+  "notes": "Local note Markdown export now belongs to the open notes view and its loaded query and notes generation. Closing the notes library, changing the query, reloading notes, or closing during the clipboard write while an export is pending no longer copies a stale selection or shows late feedback; note Markdown, history-excerpt, and diff-patch clipboard writers exclude one another. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T19:42:16Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.90",
+  "sha256": "8394b579e949c381e31864e29e9a5a42045c811ef9a67076fe40e2ab33a8b931",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.89.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.89/Orrery-Setup-3.13.89.exe",
-      "size": 89026260,
-      "sha256": "34833ccadc2ba817d494f177d41894c14a2f0798c8d5937380aae551952b353b"
+      "name": "Orrery-Setup-3.13.90.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.90/Orrery-Setup-3.13.90.exe",
+      "size": 89026393,
+      "sha256": "8394b579e949c381e31864e29e9a5a42045c811ef9a67076fe40e2ab33a8b931"
     }
   ]
 }
