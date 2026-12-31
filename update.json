@@ -1,16 +1,16 @@
 {
-  "version": "3.13.104",
-  "title": "Orrery 3.13.104",
-  "notes": "Copying a filtered note-history excerpt now snapshots the visible query, dates, toggles and sort. Editing the filter or reopening the library while the clipboard write is pending no longer keeps a stale success or failure for a different view; the history query field is locked during the copy and unchanged filters still announce the result. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:21:08Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.104",
-  "sha256": "47cda10c1968d799d8bbdb572fb308d56dfc4adca3e598d08b693c539da71e20",
+  "version": "3.13.105",
+  "title": "Orrery 3.13.105",
+  "notes": "Editing the search query draft now retires displayed local and web result groups and in-flight search replies immediately, before the next search is submitted, releasing loading states and resetting trace/receipt copy state. Same-query local and web searches still coexist. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:29:33Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.105",
+  "sha256": "f36ebf07e9e9af646974f6e7dbc501ace82dfbea6700fd8b5f584afda08fbe56",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.104.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.104/Orrery-Setup-3.13.104.exe",
-      "size": 89027840,
-      "sha256": "47cda10c1968d799d8bbdb572fb308d56dfc4adca3e598d08b693c539da71e20"
+      "name": "Orrery-Setup-3.13.105.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.105/Orrery-Setup-3.13.105.exe",
+      "size": 89028009,
+      "sha256": "f36ebf07e9e9af646974f6e7dbc501ace82dfbea6700fd8b5f584afda08fbe56"
     }
   ]
 }
