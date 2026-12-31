@@ -1,16 +1,16 @@
 {
-  "version": "3.13.118",
-  "title": "Orrery 3.13.118",
-  "notes": "Skill draft renders in both the Skills workshop and the chat composer picker now stay bound to the variable snapshot that started them. Editing a variable retires an older pending success or failure response and clears an already-rendered draft, while keeping the edited text; drafts can no longer be inserted or copied against changed variables. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:10:00Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.118",
-  "sha256": "c6a0f48dd4691cbe9a2d60faa2dbf467fa206b70573ecd13b667cdcd8567cf22",
+  "version": "3.13.119",
+  "title": "Orrery 3.13.119",
+  "notes": "Media generation briefs now stay bound to the form draft that started them. Editing a media field retires an older pending build response and clears any already-rendered brief from the changed draft, while preserving the newly typed values and releasing the old build busy state; stale briefs can no longer be inserted, copied, or exported. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T23:15:55Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.119",
+  "sha256": "58f6c8d300718dd0988914b6dc1d17984c10d45c9b573c4bcd4ef0d5f2475de8",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.118.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.118/Orrery-Setup-3.13.118.exe",
-      "size": 89028876,
-      "sha256": "c6a0f48dd4691cbe9a2d60faa2dbf467fa206b70573ecd13b667cdcd8567cf22"
+      "name": "Orrery-Setup-3.13.119.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.119/Orrery-Setup-3.13.119.exe",
+      "size": 89028860,
+      "sha256": "58f6c8d300718dd0988914b6dc1d17984c10d45c9b573c4bcd4ef0d5f2475de8"
     }
   ]
 }
