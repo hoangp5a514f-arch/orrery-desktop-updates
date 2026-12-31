@@ -1,16 +1,16 @@
 {
-  "version": "3.13.84",
-  "title": "Orrery 3.13.84",
-  "notes": "Fetching the current daily brief now carries an edition request sequence. A completed encrypted-backup restore retires an in-flight daily brief: a late reply can no longer replace the restored edition, overwrite the digest saved-note guard, start a refresh over the restored view, leave a loading indicator, or show a stale failure. A fresh brief requested after restore still applies. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T18:43:29Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.84",
-  "sha256": "8b35f4fc6e083e5fc59ffc322da21de6e29e9d62530cbad7c6b61c6681d3a2e8",
+  "version": "3.13.85",
+  "title": "Orrery 3.13.85",
+  "notes": "Daily-brief preference feedback now captures the edition request sequence when clicked. If a newer brief request starts or a backup restore advances that sequence before curator_feedback replies, the late reply cannot mark a row in the newer edition, overwrite the newer integration counter, refresh the saved library for a retired save signal, refresh the page, or show a stale failure toast. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T18:53:28Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.85",
+  "sha256": "d4643ebfc534a716c22db5a7f4f890f92dd2efdf5e503bc7c015a4b84fb25073",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.84.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.84/Orrery-Setup-3.13.84.exe",
-      "size": 89025848,
-      "sha256": "8b35f4fc6e083e5fc59ffc322da21de6e29e9d62530cbad7c6b61c6681d3a2e8"
+      "name": "Orrery-Setup-3.13.85.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.85/Orrery-Setup-3.13.85.exe",
+      "size": 89025819,
+      "sha256": "d4643ebfc534a716c22db5a7f4f890f92dd2efdf5e503bc7c015a4b84fb25073"
     }
   ]
 }
