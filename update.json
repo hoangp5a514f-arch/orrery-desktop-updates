@@ -1,16 +1,16 @@
 {
-  "version": "3.13.102",
-  "title": "Orrery 3.13.102",
-  "notes": "Adding an RSS source while settings shows unsaved choices now subscribes it with the visible draft region and interests, instead of the older saved profile, while preserving the unrelated draft across the refresh. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:02:41Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.102",
-  "sha256": "b1ab8b4ac0785fcda2820e505e597f029cc1f75ff3cf4e6423d3e18d183ea2d2",
+  "version": "3.13.103",
+  "title": "Orrery 3.13.103",
+  "notes": "Copying the web-search receipt is now single-flight and bound to the current search receipt. A pending copy ignores extra clicks, and starting a new web search retires an older clipboard write so its late failure cannot overwrite the new receipt status or clear the newer copy pending state. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:14:09Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.103",
+  "sha256": "7917ec77bac4baf0d2c68a53ec44d93c73b9827b1b856675c23d4287a4daa379",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.102.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.102/Orrery-Setup-3.13.102.exe",
-      "size": 89027709,
-      "sha256": "b1ab8b4ac0785fcda2820e505e597f029cc1f75ff3cf4e6423d3e18d183ea2d2"
+      "name": "Orrery-Setup-3.13.103.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.103/Orrery-Setup-3.13.103.exe",
+      "size": 89027826,
+      "sha256": "7917ec77bac4baf0d2c68a53ec44d93c73b9827b1b856675c23d4287a4daa379"
     }
   ]
 }
