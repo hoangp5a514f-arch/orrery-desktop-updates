@@ -1,16 +1,16 @@
 {
-  "version": "3.13.75",
-  "title": "Orrery 3.13.75",
-  "notes": "Leaving the managed-window workshop now revokes unconfirmed receipts and cancels late proposals. Closing while approval is still in flight cancels that approval before the separate execute call. Once execution has started it still completes and is audited, but its late result no longer replaces another workshop’s rows, output, or toasts. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T16:39:13Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.75",
-  "sha256": "f175467ed769989b43828d187f90ec3d92b07b54fce913ad6cb51603a3851d4c",
+  "version": "3.13.76",
+  "title": "Orrery 3.13.76",
+  "notes": "Deep Space home refreshes now carry a generation. A superseded curator_home response can no longer replace newer home data, overwrite note-capacity telemetry, show a stale error, or clear the loading state of the newer refresh. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T16:58:06Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.76",
+  "sha256": "1ba5e25f7424896102ae6cb43bd3c48631fb65166b48ee10532e1411f800d600",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.75.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.75/Orrery-Setup-3.13.75.exe",
-      "size": 89017812,
-      "sha256": "f175467ed769989b43828d187f90ec3d92b07b54fce913ad6cb51603a3851d4c"
+      "name": "Orrery-Setup-3.13.76.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.76/Orrery-Setup-3.13.76.exe",
+      "size": 89017770,
+      "sha256": "1ba5e25f7424896102ae6cb43bd3c48631fb65166b48ee10532e1411f800d600"
     }
   ]
 }
