@@ -1,16 +1,16 @@
 {
-  "version": "3.13.119",
-  "title": "Orrery 3.13.119",
-  "notes": "Media generation briefs now stay bound to the form draft that started them. Editing a media field retires an older pending build response and clears any already-rendered brief from the changed draft, while preserving the newly typed values and releasing the old build busy state; stale briefs can no longer be inserted, copied, or exported. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:15:55Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.119",
-  "sha256": "58f6c8d300718dd0988914b6dc1d17984c10d45c9b573c4bcd4ef0d5f2475de8",
+  "version": "3.13.120",
+  "title": "Orrery 3.13.120",
+  "notes": "Saving a skill in the Skills workshop now stays bound to the editor draft that was submitted. Typing during a pending save keeps the newer text and open editor, suppresses the stale success or failure, and adopts a newly created skill id so the next save updates instead of duplicating it; the pending save flag still releases when the request settles. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T23:21:33Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.120",
+  "sha256": "c5036f3a27ea016b0184ac7aadd2b407276af9088b832ce77f230c4adbc2b371",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.119.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.119/Orrery-Setup-3.13.119.exe",
-      "size": 89028860,
-      "sha256": "58f6c8d300718dd0988914b6dc1d17984c10d45c9b573c4bcd4ef0d5f2475de8"
+      "name": "Orrery-Setup-3.13.120.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.120/Orrery-Setup-3.13.120.exe",
+      "size": 89029060,
+      "sha256": "c5036f3a27ea016b0184ac7aadd2b407276af9088b832ce77f230c4adbc2b371"
     }
   ]
 }
