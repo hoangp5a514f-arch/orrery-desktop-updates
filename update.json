@@ -1,16 +1,16 @@
 {
-  "version": "3.13.91",
-  "title": "Orrery 3.13.91",
-  "notes": "Profile saves, RSS source add/remove, local learning reset, and replay now share a single pending-write lock. Duplicate or cross-action clicks cannot start overlapping writes, and the settings controls disable while one is pending while keeping chosen preferences and typed RSS fields visible. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T19:51:28Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.91",
-  "sha256": "4024e8d2f6589600041e742a66fb07353ba60765fe57351b7468b15127a1d408",
+  "version": "3.13.92",
+  "title": "Orrery 3.13.92",
+  "notes": "Document archive save and remove now stay bound to the open document reader and its archive generation. Closing the reader releases the pending indicator and retires older feedback; a late save or removal cannot overwrite a newer archive list, start its follow-up listing, show a stale toast/error, or clear a newer pending listing. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T19:57:44Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.92",
+  "sha256": "b2f9d137f48c02ba17599cd2a6474d146073b0c6d757578133a1af844354e4cc",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.91.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.91/Orrery-Setup-3.13.91.exe",
-      "size": 89026535,
-      "sha256": "4024e8d2f6589600041e742a66fb07353ba60765fe57351b7468b15127a1d408"
+      "name": "Orrery-Setup-3.13.92.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.92/Orrery-Setup-3.13.92.exe",
+      "size": 89026624,
+      "sha256": "b2f9d137f48c02ba17599cd2a6474d146073b0c6d757578133a1af844354e4cc"
     }
   ]
 }
