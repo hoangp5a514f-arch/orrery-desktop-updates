@@ -1,16 +1,16 @@
 {
-  "version": "3.13.80",
-  "title": "Orrery 3.13.80",
-  "notes": "Skill studio now supports explicit local JSON export and import of user-authored skills. Import validates the entire file before writing, adds only fresh non-colliding local IDs, never overwrites existing or built-in skills, enforces the local cap, and never executes templates. This is local file transfer only, not cloud sync or model execution; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T17:42:06Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.80",
-  "sha256": "dafb4465081c652385d2fed2414a03f38b04e96f6520d67319c70d10b9d4fcb0",
+  "version": "3.13.81",
+  "title": "Orrery 3.13.81",
+  "notes": "The chat composer now has a dedicated local skill picker with search, variable fields and deterministic prompt drafts. Insert explicitly appends a draft to the current conversation for manual review; it never sends, calls a model or executes a tool. Late replies after closing or switching skills are ignored. This is not live model execution or installed-GUI acceptance.",
+  "publishedAt": "2026-12-31T18:01:51Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.81",
+  "sha256": "867174c7abb647230c26dc98433c9926e798845277b69695ea38e438f1333b1a",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.80.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.80/Orrery-Setup-3.13.80.exe",
-      "size": 89023485,
-      "sha256": "dafb4465081c652385d2fed2414a03f38b04e96f6520d67319c70d10b9d4fcb0"
+      "name": "Orrery-Setup-3.13.81.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.81/Orrery-Setup-3.13.81.exe",
+      "size": 89025451,
+      "sha256": "867174c7abb647230c26dc98433c9926e798845277b69695ea38e438f1333b1a"
     }
   ]
 }
