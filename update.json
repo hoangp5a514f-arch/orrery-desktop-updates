@@ -1,16 +1,16 @@
 {
-  "version": "3.13.98",
-  "title": "Orrery 3.13.98",
-  "notes": "Custom search-engine name and URL templates are now view-state backed and survive rerenders; invalid attempts keep both drafts for correction, and a successful add clears them. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:38:10Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.98",
-  "sha256": "15dfde2813be7bf60e7e6a442084134de39c098e65a4ed3f20e193c79ff20a79",
+  "version": "3.13.99",
+  "title": "Orrery 3.13.99",
+  "notes": "Note import Markdown drafts now stay in view state across rerenders, and changing the draft after a preview invalidates that preview until it is generated again. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:43:34Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.99",
+  "sha256": "5ac0213b8f0ea685b935ee4236ba3d038b2775327f527a499c7ed0b3350aa127",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.98.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.98/Orrery-Setup-3.13.98.exe",
-      "size": 89027370,
-      "sha256": "15dfde2813be7bf60e7e6a442084134de39c098e65a4ed3f20e193c79ff20a79"
+      "name": "Orrery-Setup-3.13.99.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.99/Orrery-Setup-3.13.99.exe",
+      "size": 89027402,
+      "sha256": "5ac0213b8f0ea685b935ee4236ba3d038b2775327f527a499c7ed0b3350aa127"
     }
   ]
 }
