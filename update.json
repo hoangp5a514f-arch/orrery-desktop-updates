@@ -1,16 +1,16 @@
 {
-  "version": "3.13.63",
-  "title": "Orrery 3.13.63",
-  "notes": "Adds a fixed static-manifest fallback when the public GitHub Releases API is rate-limited or unavailable. Built-in installer size and SHA-256 verification remain required.",
-  "publishedAt": "2026-12-31T15:00:26Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.63",
-  "sha256": "62516df676452dc8749c1aa1a067ff9bf405b6eecf459a3c2fe81db61c4998aa",
+  "version": "3.13.64",
+  "title": "Orrery 3.13.64",
+  "notes": "Prefers stories in the requested interface language for the daily brief, fills remaining slots from other languages, and keeps the built-in GitHub update channel with its static-manifest fallback and installer size/SHA-256 verification.",
+  "publishedAt": "2026-12-31T15:05:35Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.64",
+  "sha256": "799cb9ce0fe2bc78ec726bf7f2c54032dd706bd557a44765237e317331f1fcb8",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.63.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.63/Orrery-Setup-3.13.63.exe",
-      "size": 89015803,
-      "sha256": "62516df676452dc8749c1aa1a067ff9bf405b6eecf459a3c2fe81db61c4998aa"
+      "name": "Orrery-Setup-3.13.64.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.64/Orrery-Setup-3.13.64.exe",
+      "size": 89015943,
+      "sha256": "799cb9ce0fe2bc78ec726bf7f2c54032dd706bd557a44765237e317331f1fcb8"
     }
   ]
 }
