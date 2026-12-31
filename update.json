@@ -1,16 +1,16 @@
 {
-  "version": "3.13.100",
-  "title": "Orrery 3.13.100",
-  "notes": "Note-library search text now updates the same view-state query used by rendering and loading, so rerenders while typing keep the draft and clearing the field clears that query. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:50:11Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.100",
-  "sha256": "1821e8bdeca92ffb37cef749450ff316acfb13b33a2613b44fc8c6afa7d04efa",
+  "version": "3.13.101",
+  "title": "Orrery 3.13.101",
+  "notes": "Unsaved region, daily-brief hour, and interest choices in settings now live in a view-state draft and survive unrelated rerenders. Saving still uses the existing single-flight lock and clears the draft only after success. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:54:25Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.101",
+  "sha256": "e12089cc3e6e2eb661b96bdd52b7b931d3e210c8fea7bc53521115a17746d009",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.100.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.100/Orrery-Setup-3.13.100.exe",
-      "size": 89027429,
-      "sha256": "1821e8bdeca92ffb37cef749450ff316acfb13b33a2613b44fc8c6afa7d04efa"
+      "name": "Orrery-Setup-3.13.101.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.101/Orrery-Setup-3.13.101.exe",
+      "size": 89027618,
+      "sha256": "e12089cc3e6e2eb661b96bdd52b7b931d3e210c8fea7bc53521115a17746d009"
     }
   ]
 }
