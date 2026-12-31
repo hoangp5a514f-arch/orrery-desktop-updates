@@ -1,16 +1,16 @@
 {
-  "version": "3.13.76",
-  "title": "Orrery 3.13.76",
-  "notes": "Deep Space home refreshes now carry a generation. A superseded curator_home response can no longer replace newer home data, overwrite note-capacity telemetry, show a stale error, or clear the loading state of the newer refresh. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T16:58:06Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.76",
-  "sha256": "1ba5e25f7424896102ae6cb43bd3c48631fb65166b48ee10532e1411f800d600",
+  "version": "3.13.77",
+  "title": "Orrery 3.13.77",
+  "notes": "Leaving or clearing the document reader now retires an in-flight parse. A late document_extract reply can no longer repopulate the reader, overwrite a newer document, mark a newer parse failed, or keep the next file picker locked. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T17:08:56Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.77",
+  "sha256": "13fbe7435d2d6ddb11fb6169a68cc3eabe628f5bb8559fb219d4e0211dac5558",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.76.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.76/Orrery-Setup-3.13.76.exe",
-      "size": 89017770,
-      "sha256": "1ba5e25f7424896102ae6cb43bd3c48631fb65166b48ee10532e1411f800d600"
+      "name": "Orrery-Setup-3.13.77.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.77/Orrery-Setup-3.13.77.exe",
+      "size": 89017932,
+      "sha256": "13fbe7435d2d6ddb11fb6169a68cc3eabe628f5bb8559fb219d4e0211dac5558"
     }
   ]
 }
