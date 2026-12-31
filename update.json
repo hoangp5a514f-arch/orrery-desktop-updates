@@ -1,16 +1,16 @@
 {
-  "version": "3.13.110",
-  "title": "Orrery 3.13.110",
-  "notes": "Leaving the encrypted-backup/vault workshop now retires its pending local and cloud snapshot work and releases busy flags immediately. A reopened workshop can start fresh work; an older visit cannot overwrite newer snapshot or vault state, clear a newer busy state, wipe fresh credentials or continue an abandoned cloud download into a restore. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T22:06:27Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.110",
-  "sha256": "b895fe1fb2c1340abfc7df5303e58c8dd902c21f127528193deff1fd1dd3a8b8",
+  "version": "3.13.111",
+  "title": "Orrery 3.13.111",
+  "notes": "Computer-ops audit history now follows the latest audit refresh. An older audit read that resolves late can no longer replace newer audit events displayed in the managed-window workshop, and leaving the workshop advances the audit generation so a pre-leave read cannot overwrite the next visit. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T22:13:36Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.111",
+  "sha256": "821d1c6f3feb7036a17e4f012832eced15c53f30391d131143849b211f2a0007",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.110.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.110/Orrery-Setup-3.13.110.exe",
-      "size": 89028529,
-      "sha256": "b895fe1fb2c1340abfc7df5303e58c8dd902c21f127528193deff1fd1dd3a8b8"
+      "name": "Orrery-Setup-3.13.111.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.111/Orrery-Setup-3.13.111.exe",
+      "size": 89028486,
+      "sha256": "821d1c6f3feb7036a17e4f012832eced15c53f30391d131143849b211f2a0007"
     }
   ]
 }
