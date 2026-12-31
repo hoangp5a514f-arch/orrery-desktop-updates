@@ -1,16 +1,16 @@
 {
-  "version": "3.13.78",
-  "title": "Orrery 3.13.78",
-  "notes": "Skill studio now supports user-authored local skill templates: create, edit, and delete with strict template and variable validation, on-device storage, explicit delete confirmation, escaped draft-only output, and stale-reply isolation. No model or tool is executed, custom skills are not yet included in encrypted backups, and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T17:20:45Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.78",
-  "sha256": "f12d939755178872b0f7530e4a11865d5dcc67084cffc890f4b656f810038424",
+  "version": "3.13.79",
+  "title": "Orrery 3.13.79",
+  "notes": "Explicit encrypted portable backups now include validated user-authored local skills, report their count in the vault summary, and restore them with legacy-snapshot compatibility, malformed-skill rejection, and encrypted safety-snapshot recovery. This remains a manual local/WebDAV snapshot flow, not automatic backup, cloud sync, or key recovery; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T17:31:46Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.79",
+  "sha256": "c25c0884149b189ccf3e833a4dcbf25bdf63c29cc32d2674b6defe08d95fc68f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.78.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.78/Orrery-Setup-3.13.78.exe",
-      "size": 89021514,
-      "sha256": "f12d939755178872b0f7530e4a11865d5dcc67084cffc890f4b656f810038424"
+      "name": "Orrery-Setup-3.13.79.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.79/Orrery-Setup-3.13.79.exe",
+      "size": 89021843,
+      "sha256": "c25c0884149b189ccf3e833a4dcbf25bdf63c29cc32d2674b6defe08d95fc68f"
     }
   ]
 }
