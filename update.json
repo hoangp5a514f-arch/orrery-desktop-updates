@@ -1,16 +1,16 @@
 {
-  "version": "3.13.107",
-  "title": "Orrery 3.13.107",
-  "notes": "Daily-brief save/less feedback is now single-flight for the current edition: pending buttons are disabled, duplicate clicks are ignored, and a newly fetched brief or restored backup retires older pending feedback so late replies cannot update the new edition, learned counter or toast. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:39:30Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.107",
-  "sha256": "cfb24886b4206afb2688a98e6afe671505239e9cfbe149c03de3e29461a4b4c3",
+  "version": "3.13.108",
+  "title": "Orrery 3.13.108",
+  "notes": "Leaving the consent-gated managed-window workshop now releases its busy state immediately, so reopening can start a fresh request while an older proposal is still pending. The retired request is still revoked at the policy boundary and its late settlement cannot clear the new request busy state or replace its receipt. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:48:36Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.108",
+  "sha256": "e48d375abf15d9060b640460944101e76fa72abd57d337c0707abe6293ff6ce6",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.107.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.107/Orrery-Setup-3.13.107.exe",
-      "size": 89028234,
-      "sha256": "cfb24886b4206afb2688a98e6afe671505239e9cfbe149c03de3e29461a4b4c3"
+      "name": "Orrery-Setup-3.13.108.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.108/Orrery-Setup-3.13.108.exe",
+      "size": 89028216,
+      "sha256": "e48d375abf15d9060b640460944101e76fa72abd57d337c0707abe6293ff6ce6"
     }
   ]
 }
