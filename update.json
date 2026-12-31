@@ -1,16 +1,16 @@
 {
-  "version": "3.13.117",
-  "title": "Orrery 3.13.117",
-  "notes": "Search-to-note handoffs now stay bound to the notes-library visit that opened them. Closing the library while its lists are still loading suppresses the late success or occupied-draft refusal toast and error, preserves the seeded draft text, and avoids focusing the closed form. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:01:53Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.117",
-  "sha256": "86b8d89cc57e1679afe40cf39dd368bbe69fecd34035016069599d92962f9450",
+  "version": "3.13.118",
+  "title": "Orrery 3.13.118",
+  "notes": "Skill draft renders in both the Skills workshop and the chat composer picker now stay bound to the variable snapshot that started them. Editing a variable retires an older pending success or failure response and clears an already-rendered draft, while keeping the edited text; drafts can no longer be inserted or copied against changed variables. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T23:10:00Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.118",
+  "sha256": "c6a0f48dd4691cbe9a2d60faa2dbf467fa206b70573ecd13b667cdcd8567cf22",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.117.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.117/Orrery-Setup-3.13.117.exe",
-      "size": 89028859,
-      "sha256": "86b8d89cc57e1679afe40cf39dd368bbe69fecd34035016069599d92962f9450"
+      "name": "Orrery-Setup-3.13.118.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.118/Orrery-Setup-3.13.118.exe",
+      "size": 89028876,
+      "sha256": "c6a0f48dd4691cbe9a2d60faa2dbf467fa206b70573ecd13b667cdcd8567cf22"
     }
   ]
 }
