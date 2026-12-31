@@ -1,16 +1,16 @@
 {
-  "version": "3.13.88",
-  "title": "Orrery 3.13.88",
-  "notes": "History-excerpt and diff-patch clipboard feedback now stays bound to the panel, revision, and selected diff that started it. Closing or switching views while a clipboard write is pending no longer shows a late toast or error; the two copy actions also exclude each other. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T19:27:46Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.88",
-  "sha256": "b2a7044f2b7a35b1a45f78f3263fc3394855f4c945058a9e71c85baa8968fc2b",
+  "version": "3.13.89",
+  "title": "Orrery 3.13.89",
+  "notes": "Rendered skill-prompt and offline media-brief clipboard feedback now belongs to the draft that started it. Closing the inspector, rendering another draft, clearing the brief, or switching the view while a clipboard write is pending no longer shows a late toast or error; both copy actions are single-flight. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T19:35:06Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.89",
+  "sha256": "34833ccadc2ba817d494f177d41894c14a2f0798c8d5937380aae551952b353b",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.88.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.88/Orrery-Setup-3.13.88.exe",
-      "size": 89026061,
-      "sha256": "b2a7044f2b7a35b1a45f78f3263fc3394855f4c945058a9e71c85baa8968fc2b"
+      "name": "Orrery-Setup-3.13.89.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.89/Orrery-Setup-3.13.89.exe",
+      "size": 89026260,
+      "sha256": "34833ccadc2ba817d494f177d41894c14a2f0798c8d5937380aae551952b353b"
     }
   ]
 }
