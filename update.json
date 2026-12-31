@@ -1,16 +1,16 @@
 {
-  "version": "3.13.96",
-  "title": "Orrery 3.13.96",
-  "notes": "Note save and delete are now bound to the open notes library visit. Closing the library releases the busy lock and lets the user reopen immediately; a late reply cannot reset a newer draft, reload lists, show a stale toast/error, or clear a newer action. Same-edition digest state still reconciles, while an older edition cannot overwrite a newer guard. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:24:47Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.96",
-  "sha256": "02d6b2c3567341943f0e8fddf63d650c0d717740f7d37c2c2d7dc29cbd2e64db",
+  "version": "3.13.97",
+  "title": "Orrery 3.13.97",
+  "notes": "Citation coverage answer and source drafts are now view-state backed, so unrelated refreshes keep typed text. Editing a draft while an audit is pending retires the late reply: it cannot attach an old result or error to the newer text, while the newer draft survives completion. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:33:14Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.97",
+  "sha256": "32f3462bc53b54905ae3ee8401f1514a02801cf4a368c9fcd6856b56a07ea880",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.96.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.96/Orrery-Setup-3.13.96.exe",
-      "size": 89027203,
-      "sha256": "02d6b2c3567341943f0e8fddf63d650c0d717740f7d37c2c2d7dc29cbd2e64db"
+      "name": "Orrery-Setup-3.13.97.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.97/Orrery-Setup-3.13.97.exe",
+      "size": 89027375,
+      "sha256": "32f3462bc53b54905ae3ee8401f1514a02801cf4a368c9fcd6856b56a07ea880"
     }
   ]
 }
