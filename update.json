@@ -1,16 +1,16 @@
 {
-  "version": "3.13.85",
-  "title": "Orrery 3.13.85",
-  "notes": "Daily-brief preference feedback now captures the edition request sequence when clicked. If a newer brief request starts or a backup restore advances that sequence before curator_feedback replies, the late reply cannot mark a row in the newer edition, overwrite the newer integration counter, refresh the saved library for a retired save signal, refresh the page, or show a stale failure toast. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T18:53:28Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.85",
-  "sha256": "d4643ebfc534a716c22db5a7f4f890f92dd2efdf5e503bc7c015a4b84fb25073",
+  "version": "3.13.86",
+  "title": "Orrery 3.13.86",
+  "notes": "Clearing or editing a note draft handed off from local Q&A or search now retires the older handoff. A late saved-library load cannot recreate the draft, show a stale occupied error or success toast, or steal focus. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T19:12:04Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.86",
+  "sha256": "cd82932626043be7b4d168f408af02eeabe0d42358431db915f2da37f0427aac",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.85.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.85/Orrery-Setup-3.13.85.exe",
-      "size": 89025819,
-      "sha256": "d4643ebfc534a716c22db5a7f4f890f92dd2efdf5e503bc7c015a4b84fb25073"
+      "name": "Orrery-Setup-3.13.86.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.86/Orrery-Setup-3.13.86.exe",
+      "size": 89025923,
+      "sha256": "cd82932626043be7b4d168f408af02eeabe0d42358431db915f2da37f0427aac"
     }
   ]
 }
