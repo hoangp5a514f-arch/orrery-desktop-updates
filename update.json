@@ -1,16 +1,16 @@
 {
-  "version": "3.13.77",
-  "title": "Orrery 3.13.77",
-  "notes": "Leaving or clearing the document reader now retires an in-flight parse. A late document_extract reply can no longer repopulate the reader, overwrite a newer document, mark a newer parse failed, or keep the next file picker locked. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T17:08:56Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.77",
-  "sha256": "13fbe7435d2d6ddb11fb6169a68cc3eabe628f5bb8559fb219d4e0211dac5558",
+  "version": "3.13.78",
+  "title": "Orrery 3.13.78",
+  "notes": "Skill studio now supports user-authored local skill templates: create, edit, and delete with strict template and variable validation, on-device storage, explicit delete confirmation, escaped draft-only output, and stale-reply isolation. No model or tool is executed, custom skills are not yet included in encrypted backups, and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T17:20:45Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.78",
+  "sha256": "f12d939755178872b0f7530e4a11865d5dcc67084cffc890f4b656f810038424",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.77.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.77/Orrery-Setup-3.13.77.exe",
-      "size": 89017932,
-      "sha256": "13fbe7435d2d6ddb11fb6169a68cc3eabe628f5bb8559fb219d4e0211dac5558"
+      "name": "Orrery-Setup-3.13.78.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.78/Orrery-Setup-3.13.78.exe",
+      "size": 89021514,
+      "sha256": "f12d939755178872b0f7530e4a11865d5dcc67084cffc890f4b656f810038424"
     }
   ]
 }
