@@ -1,16 +1,16 @@
 {
-  "version": "3.13.109",
-  "title": "Orrery 3.13.109",
-  "notes": "Leaving the media workshop now retires its pending build, storyboard export, procedural poster and clipboard copy work and releases their busy flags immediately. A reopened workshop can start fresh work; the older visit cannot overwrite new output, clear a newer busy state, trigger a late download or announce stale feedback. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T21:53:42Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.109",
-  "sha256": "ab431a69ab77ad9c916fba5aeec1bec09a3b349d862a31848598c70c989d76b4",
+  "version": "3.13.110",
+  "title": "Orrery 3.13.110",
+  "notes": "Leaving the encrypted-backup/vault workshop now retires its pending local and cloud snapshot work and releases busy flags immediately. A reopened workshop can start fresh work; an older visit cannot overwrite newer snapshot or vault state, clear a newer busy state, wipe fresh credentials or continue an abandoned cloud download into a restore. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T22:06:27Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.110",
+  "sha256": "b895fe1fb2c1340abfc7df5303e58c8dd902c21f127528193deff1fd1dd3a8b8",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.109.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.109/Orrery-Setup-3.13.109.exe",
-      "size": 89028286,
-      "sha256": "ab431a69ab77ad9c916fba5aeec1bec09a3b349d862a31848598c70c989d76b4"
+      "name": "Orrery-Setup-3.13.110.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.110/Orrery-Setup-3.13.110.exe",
+      "size": 89028529,
+      "sha256": "b895fe1fb2c1340abfc7df5303e58c8dd902c21f127528193deff1fd1dd3a8b8"
     }
   ]
 }
