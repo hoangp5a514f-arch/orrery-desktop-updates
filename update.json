@@ -1,16 +1,16 @@
 {
-  "version": "3.13.70",
-  "title": "Orrery 3.13.70",
-  "notes": "Skill Studio now isolates list searches, opened skill details, draft rendering and error replies from newer selections. Closing the studio or switching workshop ignores late responses, and reusable skills remain local deterministic drafts that are not executed or sent automatically.",
-  "publishedAt": "2026-12-31T16:03:31Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.70",
-  "sha256": "19934ec9b798468e60ac36ceef6c7f93cf0af6513e9c500dcac083254c13a1fa",
+  "version": "3.13.71",
+  "title": "Orrery 3.13.71",
+  "notes": "Saved-library searches, local note lists and revision history now isolate each request. Late responses or errors from an older load cannot replace, mark failed, or clear the newer view. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T16:14:35Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.71",
+  "sha256": "9a2a1b448006c5335dee0250ac2fe895c8d0d4b04d2e2a7654bba4a84b0a956e",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.70.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.70/Orrery-Setup-3.13.70.exe",
-      "size": 89017037,
-      "sha256": "19934ec9b798468e60ac36ceef6c7f93cf0af6513e9c500dcac083254c13a1fa"
+      "name": "Orrery-Setup-3.13.71.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.71/Orrery-Setup-3.13.71.exe",
+      "size": 89017254,
+      "sha256": "9a2a1b448006c5335dee0250ac2fe895c8d0d4b04d2e2a7654bba4a84b0a956e"
     }
   ]
 }
