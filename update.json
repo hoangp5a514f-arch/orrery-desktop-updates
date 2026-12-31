@@ -1,16 +1,16 @@
 {
-  "version": "3.13.101",
-  "title": "Orrery 3.13.101",
-  "notes": "Unsaved region, daily-brief hour, and interest choices in settings now live in a view-state draft and survive unrelated rerenders. Saving still uses the existing single-flight lock and clears the draft only after success. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:54:25Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.101",
-  "sha256": "e12089cc3e6e2eb661b96bdd52b7b931d3e210c8fea7bc53521115a17746d009",
+  "version": "3.13.102",
+  "title": "Orrery 3.13.102",
+  "notes": "Adding an RSS source while settings shows unsaved choices now subscribes it with the visible draft region and interests, instead of the older saved profile, while preserving the unrelated draft across the refresh. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T21:02:41Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.102",
+  "sha256": "b1ab8b4ac0785fcda2820e505e597f029cc1f75ff3cf4e6423d3e18d183ea2d2",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.101.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.101/Orrery-Setup-3.13.101.exe",
-      "size": 89027618,
-      "sha256": "e12089cc3e6e2eb661b96bdd52b7b931d3e210c8fea7bc53521115a17746d009"
+      "name": "Orrery-Setup-3.13.102.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.102/Orrery-Setup-3.13.102.exe",
+      "size": 89027709,
+      "sha256": "b1ab8b4ac0785fcda2820e505e597f029cc1f75ff3cf4e6423d3e18d183ea2d2"
     }
   ]
 }
