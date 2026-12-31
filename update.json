@@ -1,16 +1,16 @@
 {
-  "version": "3.13.113",
-  "title": "Orrery 3.13.113",
-  "notes": "Copying the daily brief is now single-flight with an explicit pending state and four-language copying label. A second click is ignored while pending, and an older clipboard write that settles after a new edition copy starts cannot clear the newer pending flag or mark the newer edition copied/failed. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T22:32:54Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.113",
-  "sha256": "d9054fe0b175356bb3b07ca96128eb76a5f6bf5dbb1a081a4259bf8a02e080d8",
+  "version": "3.13.114",
+  "title": "Orrery 3.13.114",
+  "notes": "Closing the notes library now retires pending filtered-history excerpt and revision patch copies. Reopening the library starts without a stale busy lock, and a late settlement from the retired clipboard write cannot clear a newer copy pending state or announce success in the new visit. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T22:40:50Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.114",
+  "sha256": "493a7ae1fb090bdbacb8b7327045d32754b82595385044434c52478dcf5ff3ea",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.113.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.113/Orrery-Setup-3.13.113.exe",
-      "size": 89028555,
-      "sha256": "d9054fe0b175356bb3b07ca96128eb76a5f6bf5dbb1a081a4259bf8a02e080d8"
+      "name": "Orrery-Setup-3.13.114.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.114/Orrery-Setup-3.13.114.exe",
+      "size": 89028696,
+      "sha256": "493a7ae1fb090bdbacb8b7327045d32754b82595385044434c52478dcf5ff3ea"
     }
   ]
 }
