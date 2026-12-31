@@ -1,16 +1,16 @@
 {
-  "version": "3.13.87",
-  "title": "Orrery 3.13.87",
-  "notes": "Search-result add-to-note now uses the same draft sequence guard as local Q&A. Cancelling or clearing a draft while opening the notes panel no longer lets a late continuation restore the draft, raise a stale occupied error, or show a stale success toast. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T19:17:14Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.87",
-  "sha256": "dc34a4cebbcae259eda0df280a23bad7cc74b98d8d5eb7e20bb2d8d5e5662722",
+  "version": "3.13.88",
+  "title": "Orrery 3.13.88",
+  "notes": "History-excerpt and diff-patch clipboard feedback now stays bound to the panel, revision, and selected diff that started it. Closing or switching views while a clipboard write is pending no longer shows a late toast or error; the two copy actions also exclude each other. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T19:27:46Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.88",
+  "sha256": "b2a7044f2b7a35b1a45f78f3263fc3394855f4c945058a9e71c85baa8968fc2b",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.87.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.87/Orrery-Setup-3.13.87.exe",
-      "size": 89025960,
-      "sha256": "dc34a4cebbcae259eda0df280a23bad7cc74b98d8d5eb7e20bb2d8d5e5662722"
+      "name": "Orrery-Setup-3.13.88.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.88/Orrery-Setup-3.13.88.exe",
+      "size": 89026061,
+      "sha256": "b2a7044f2b7a35b1a45f78f3263fc3394855f4c945058a9e71c85baa8968fc2b"
     }
   ]
 }
