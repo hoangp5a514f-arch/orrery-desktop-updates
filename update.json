@@ -1,16 +1,16 @@
 {
-  "version": "3.13.99",
-  "title": "Orrery 3.13.99",
-  "notes": "Note import Markdown drafts now stay in view state across rerenders, and changing the draft after a preview invalidates that preview until it is generated again. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T20:43:34Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.99",
-  "sha256": "5ac0213b8f0ea685b935ee4236ba3d038b2775327f527a499c7ed0b3350aa127",
+  "version": "3.13.100",
+  "title": "Orrery 3.13.100",
+  "notes": "Note-library search text now updates the same view-state query used by rendering and loading, so rerenders while typing keep the draft and clearing the field clears that query. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2026-12-31T20:50:11Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.100",
+  "sha256": "1821e8bdeca92ffb37cef749450ff316acfb13b33a2613b44fc8c6afa7d04efa",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.99.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.99/Orrery-Setup-3.13.99.exe",
-      "size": 89027402,
-      "sha256": "5ac0213b8f0ea685b935ee4236ba3d038b2775327f527a499c7ed0b3350aa127"
+      "name": "Orrery-Setup-3.13.100.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.100/Orrery-Setup-3.13.100.exe",
+      "size": 89027429,
+      "sha256": "1821e8bdeca92ffb37cef749450ff316acfb13b33a2613b44fc8c6afa7d04efa"
     }
   ]
 }
