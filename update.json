@@ -1,16 +1,16 @@
 {
-  "version": "3.18.6",
-  "title": "Orrery 3.18.6",
-  "notes": "Orrery 3.18.6 expands the local-first Orrery Commons prototype with category filters, custom category labels and category search alongside the local category assistant. Accepted friends get unlimited dedicated friend chats; non-friends are limited to one plain-text request until the recipient replies, with media and links rejected before a reply. Recipients can report messages and owner/moderator reviewers can remove or dismiss reports. Profiles gain coarse-city-only location, deterministic avatar presets and friends/public/private bio visibility to strengthen anti-doxxing privacy. Private messages and reports never feed preference AI. All forum data remains local; no remote multi-user backend or server moderation is deployed. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-01T13:44:40Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.6",
-  "sha256": "590e7a57bf80357380157947c728006190faa88997efff2358bfcd81dc47da97",
+  "version": "3.18.7",
+  "title": "Orrery 3.18.7",
+  "notes": "Orrery 3.18.7 makes every state-changing action on the two-layer control stage require a fresh single-use user approval before it runs in the outer or hidden inner window. Pending approvals expire, are capped, and are cancelled by closing or leaving; typed content is never written to the audit log. The visible outer stage now shows a small purple Orrery status HUD beside it that follows the window and never steals focus or pointer input; the hidden inner mirror remains visually separate. This is not arbitrary OS-level desktop control. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-01T14:06:12Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.7",
+  "sha256": "fcb4af4dbe3e27f1ff1e0af5d2772a55242a98502022115f5d6b1e09409a3a32",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.6.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.6/Orrery-Setup-3.18.6.exe",
-      "size": 89105267,
-      "sha256": "590e7a57bf80357380157947c728006190faa88997efff2358bfcd81dc47da97"
+      "name": "Orrery-Setup-3.18.7.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.7/Orrery-Setup-3.18.7.exe",
+      "size": 89108399,
+      "sha256": "fcb4af4dbe3e27f1ff1e0af5d2772a55242a98502022115f5d6b1e09409a3a32"
     }
   ]
 }
