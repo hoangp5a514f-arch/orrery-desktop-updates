@@ -1,16 +1,16 @@
 {
-  "version": "3.13.136",
-  "title": "Orrery 3.13.136",
-  "notes": "RSS feed bodies are now capped while streaming. Responses without Content-Length are read incrementally, rejected and cancelled as soon as the 2 MB byte limit is crossed, and decoded once as UTF-8 before parsing, so a chunked or malicious feed cannot allocate an unbounded body first. Declared oversized responses also cancel their body. Feed, backend, search and renderer tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T02:12:49Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.136",
-  "sha256": "26125d53a8f19b9665263a8f8d4be2a1bf561e9108ba9af5756e9ad1d397f8dc",
+  "version": "3.13.137",
+  "title": "Orrery 3.13.137",
+  "notes": "Automatic encyclopedia discovery now follows every supported detected query language instead of falling back to English for Spanish, Russian, Arabic, Portuguese and Italian. Chinese variants still map to zh, explicit engine choices and custom endpoints are unchanged, and unknown values retain the English fallback. Search, reader, backend and renderer tests and a Windows candidate installer are included; no live-provider or installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T02:28:29Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.137",
+  "sha256": "c53b0f8ba84aa65d71cf50eda7fb6419825107820a38c1755eaf7bccc641ee39",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.136.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.136/Orrery-Setup-3.13.136.exe",
-      "size": 89029904,
-      "sha256": "26125d53a8f19b9665263a8f8d4be2a1bf561e9108ba9af5756e9ad1d397f8dc"
+      "name": "Orrery-Setup-3.13.137.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.137/Orrery-Setup-3.13.137.exe",
+      "size": 89030048,
+      "sha256": "c53b0f8ba84aa65d71cf50eda7fb6419825107820a38c1755eaf7bccc641ee39"
     }
   ]
 }
