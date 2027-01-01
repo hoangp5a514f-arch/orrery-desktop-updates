@@ -1,16 +1,16 @@
 {
-  "version": "3.13.137",
-  "title": "Orrery 3.13.137",
-  "notes": "Automatic encyclopedia discovery now follows every supported detected query language instead of falling back to English for Spanish, Russian, Arabic, Portuguese and Italian. Chinese variants still map to zh, explicit engine choices and custom endpoints are unchanged, and unknown values retain the English fallback. Search, reader, backend and renderer tests and a Windows candidate installer are included; no live-provider or installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T02:28:29Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.137",
-  "sha256": "c53b0f8ba84aa65d71cf50eda7fb6419825107820a38c1755eaf7bccc641ee39",
+  "version": "3.13.138",
+  "title": "Orrery 3.13.138",
+  "notes": "Closing the local Q&A panel now retires a pending answer copy. Reopening starts with usable copy controls, and a late clipboard outcome from the closed visit cannot mark a reopened answer or disturb a fresh copy. Local model transport, questions, answers and citations are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T02:45:11Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.138",
+  "sha256": "77f957d30c31e3582eba97883ccc9b7bb9fc6fb36c7d6eed0cdfc7372cc04d22",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.137.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.137/Orrery-Setup-3.13.137.exe",
+      "name": "Orrery-Setup-3.13.138.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.138/Orrery-Setup-3.13.138.exe",
       "size": 89030048,
-      "sha256": "c53b0f8ba84aa65d71cf50eda7fb6419825107820a38c1755eaf7bccc641ee39"
+      "sha256": "77f957d30c31e3582eba97883ccc9b7bb9fc6fb36c7d6eed0cdfc7372cc04d22"
     }
   ]
 }
