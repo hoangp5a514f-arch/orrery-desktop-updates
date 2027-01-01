@@ -1,16 +1,16 @@
 {
-  "version": "3.13.129",
-  "title": "Orrery 3.13.129",
-  "notes": "Local Q&A note handoffs now stay bound to the attempt that started them. While the notes lists are loading, a newer local question or validation error, clear, or panel close retires the older handoff feedback: its late success can no longer clear the new error, and its late failure cannot be written into the closed panel. The note draft itself is still filled for review, and no local prompt, clipboard or transport behavior changes. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T01:22:53Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.129",
-  "sha256": "755cb02afe2d9330038d02ae1294da35b55a9da9d4a26e54e054674cf35770e4",
+  "version": "3.13.130",
+  "title": "Orrery 3.13.130",
+  "notes": "The citation audit panel can now be closed while a local citation audit is pending. Closing releases the audit loading state and retires that request, so reopening starts clean and a late result or failure from the abandoned visit cannot appear. Current in-flight audits are still single-flight; audit input, validation, backend behavior and privacy are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T01:35:42Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.130",
+  "sha256": "30ff6b4a5893f26c32965a6688350a444c734f27099425bb0f7746c340896343",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.129.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.129/Orrery-Setup-3.13.129.exe",
-      "size": 89029452,
-      "sha256": "755cb02afe2d9330038d02ae1294da35b55a9da9d4a26e54e054674cf35770e4"
+      "name": "Orrery-Setup-3.13.130.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.130/Orrery-Setup-3.13.130.exe",
+      "size": 89029526,
+      "sha256": "30ff6b4a5893f26c32965a6688350a444c734f27099425bb0f7746c340896343"
     }
   ]
 }
