@@ -1,16 +1,16 @@
 {
-  "version": "3.13.123",
-  "title": "Orrery 3.13.123",
-  "notes": "Citation coverage audit results now stay bound to the exact draft that was checked. Editing the reviewed answer or source list clears the old pass/review panel and stale error while preserving the new text; late success or failure responses for a changed draft remain discarded. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2026-12-31T23:43:45Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.123",
-  "sha256": "225f29d54bb1eeaf602b4fd0b21f30c1e666ac70d500468448d08816f139b95f",
+  "version": "3.13.124",
+  "title": "Orrery 3.13.124",
+  "notes": "Web search leads, query translation and trace receipts now stay bound to the source language, target language and enabled engines that produced them. Changing search options retires in-flight replies and clears displayed web results/receipts while preserving local index results; newer requests stay loading and stale failures stay silent. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T00:47:49Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.124",
+  "sha256": "191c5f551497d6eb944465b5695828ade374a46a547fd2d5d01f1a64b9edde96",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.123.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.123/Orrery-Setup-3.13.123.exe",
-      "size": 89029266,
-      "sha256": "225f29d54bb1eeaf602b4fd0b21f30c1e666ac70d500468448d08816f139b95f"
+      "name": "Orrery-Setup-3.13.124.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.124/Orrery-Setup-3.13.124.exe",
+      "size": 89029385,
+      "sha256": "191c5f551497d6eb944465b5695828ade374a46a547fd2d5d01f1a64b9edde96"
     }
   ]
 }
