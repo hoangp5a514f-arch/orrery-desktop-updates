@@ -1,16 +1,16 @@
 {
-  "version": "3.13.138",
-  "title": "Orrery 3.13.138",
-  "notes": "Closing the local Q&A panel now retires a pending answer copy. Reopening starts with usable copy controls, and a late clipboard outcome from the closed visit cannot mark a reopened answer or disturb a fresh copy. Local model transport, questions, answers and citations are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T02:45:11Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.138",
-  "sha256": "77f957d30c31e3582eba97883ccc9b7bb9fc6fb36c7d6eed0cdfc7372cc04d22",
+  "version": "3.14.0",
+  "title": "Orrery 3.14.0",
+  "notes": "Local Q&A now retires a closed panel visit through every close path, including the Deep Space header toggle. A pending answer copy no longer leaves reopened copy controls disabled or lets a late clipboard result mark a new answer, and a pending connectivity probe is abandoned so its old reply cannot label or replace a reopened panel. Reopening auto-probes when reachability is unknown. This batch moves the app to 3.14.0 and updates the gate badge. Local model transport, questions, answers and citations are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T03:02:29Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.14.0",
+  "sha256": "425cf823b98a039741ebad1476939991d17a0f749e8bce9877be96ec6cb960ee",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.138.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.138/Orrery-Setup-3.13.138.exe",
-      "size": 89030048,
-      "sha256": "77f957d30c31e3582eba97883ccc9b7bb9fc6fb36c7d6eed0cdfc7372cc04d22"
+      "name": "Orrery-Setup-3.14.0.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.14.0/Orrery-Setup-3.14.0.exe",
+      "size": 89030054,
+      "sha256": "425cf823b98a039741ebad1476939991d17a0f749e8bce9877be96ec6cb960ee"
     }
   ]
 }
