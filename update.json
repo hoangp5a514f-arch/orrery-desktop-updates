@@ -1,16 +1,16 @@
 {
-  "version": "3.16.2",
-  "title": "Orrery 3.16.2",
-  "notes": "Orrery 3.16.2 adds Hermes, the built-in Chromium browser for provider sign-in and docked pages, with a cleaned user agent that keeps the real platform and Chromium tokens but omits the embedded Electron and Orrery product tokens; third-party site acceptance and live provider login remain unverified. It also adds an optional target-model read-back check for project handoffs: paste a model restatement and see coarse local word/CJK-bigram hints for goals, constraints, decisions and open tasks, explicitly labelled as lexical clues, not semantic grading or proof of completion. Read-back runs only on local input; no model call, automatic send, upload or new storage is added. Automated/jsdom checks and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-01T09:47:44Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.16.2",
-  "sha256": "e98578ac944df4f98a07d8d31407ffefbcf0e74bc2ff685867d27650e8869924",
+  "version": "3.17.0",
+  "title": "Orrery 3.17.0",
+  "notes": "Orrery 3.17.0 makes Deep Space interest cards clickable category filters, expands the built-in source catalogue to 796 routes (60 screened first-party feeds plus 736 explicitly experimental locale/topic routes), and adds 29 newly live-screened first-party feeds across multiple languages and regions. It widens search and Wikipedia language coverage to 64 languages and makes RSS fetching retry transient network failures once with bounded concurrency, while preserving attribution, source health and stale-request guards. Experimental Google News routes were unreachable from the probe network; reachability is network-dependent and not guaranteed. Automated/jsdom checks and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-01T10:39:27Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.17.0",
+  "sha256": "edc53539819f521aa197311262b32f6ccb63dd691e2daae18a456e8033b7f1cd",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.16.2.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.16.2/Orrery-Setup-3.16.2.exe",
-      "size": 89057631,
-      "sha256": "e98578ac944df4f98a07d8d31407ffefbcf0e74bc2ff685867d27650e8869924"
+      "name": "Orrery-Setup-3.17.0.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.17.0/Orrery-Setup-3.17.0.exe",
+      "size": 89063804,
+      "sha256": "edc53539819f521aa197311262b32f6ccb63dd691e2daae18a456e8033b7f1cd"
     }
   ]
 }
