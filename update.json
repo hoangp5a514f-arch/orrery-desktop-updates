@@ -1,16 +1,16 @@
 {
-  "version": "3.18.1",
-  "title": "Orrery 3.18.1",
-  "notes": "Orrery 3.18.1 is a patch release: after an update the app discards update results cached for the previous installed version and checks again on relaunch; the installer fallback launches the new executable for legacy silent updates and recovers a failed old uninstaller only inside an Orrery install directory with bounded retries. Deep Space now declares a per-program network allowlist visible to the preference panel: source feeds, web search and page reads may use the loopback CONNECT tunnel, while model APIs, updater, cloud vault and MCP tools stay direct, local and offline features stay local, and the built-in provider browser manages its own network. No proxy address or secret is exposed. Automated tests and an unsigned Windows candidate installer are included; signed distribution and installed-GUI acceptance are not claimed.",
-  "publishedAt": "2027-01-01T11:38:57Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.1",
-  "sha256": "af6998d9bb12623219e3af827cb983c658611a57f42d3efb0cb913dab76842d3",
+  "version": "3.18.2",
+  "title": "Orrery 3.18.2",
+  "notes": "Orrery 3.18.2 is a patch release adding a two-step local cleanup for old version remnants: it removes only Orrery cached update installers, the legacy updater cache and allowlisted regenerable browser caches, refuses while an update is in progress, and leaves sign-in state, provider partitions, update preferences and user records intact. The settings UI reports partial failures honestly. Automated tests and an unsigned Windows candidate installer are included; signed distribution and installed-GUI acceptance are not claimed.",
+  "publishedAt": "2027-01-01T11:56:26Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.2",
+  "sha256": "90dd8dfb27eb1af43eeb4bb2767402fd2ad07cf249c5f2b6ef8d67c3e7516338",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.1.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.1/Orrery-Setup-3.18.1.exe",
-      "size": 89068630,
-      "sha256": "af6998d9bb12623219e3af827cb983c658611a57f42d3efb0cb913dab76842d3"
+      "name": "Orrery-Setup-3.18.2.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.2/Orrery-Setup-3.18.2.exe",
+      "size": 89070158,
+      "sha256": "90dd8dfb27eb1af43eeb4bb2767402fd2ad07cf249c5f2b6ef8d67c3e7516338"
     }
   ]
 }
