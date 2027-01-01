@@ -1,16 +1,16 @@
 {
-  "version": "3.13.135",
-  "title": "Orrery 3.13.135",
-  "notes": "Atom alternate links and RSS media:content/enclosure image URLs now decode XML attribute entities once. Query separators in feed links and cover images become real ampersands instead of literal &amp;, while nested entity text stays readable at one level. Feed, backend, search and renderer tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T02:07:39Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.135",
-  "sha256": "5ca98a212464f7bc87631c7ff60ce73f5b2eeeb4f0d2a6dfd55c64d917e4e954",
+  "version": "3.13.136",
+  "title": "Orrery 3.13.136",
+  "notes": "RSS feed bodies are now capped while streaming. Responses without Content-Length are read incrementally, rejected and cancelled as soon as the 2 MB byte limit is crossed, and decoded once as UTF-8 before parsing, so a chunked or malicious feed cannot allocate an unbounded body first. Declared oversized responses also cancel their body. Feed, backend, search and renderer tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T02:12:49Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.136",
+  "sha256": "26125d53a8f19b9665263a8f8d4be2a1bf561e9108ba9af5756e9ad1d397f8dc",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.135.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.135/Orrery-Setup-3.13.135.exe",
-      "size": 89029648,
-      "sha256": "5ca98a212464f7bc87631c7ff60ce73f5b2eeeb4f0d2a6dfd55c64d917e4e954"
+      "name": "Orrery-Setup-3.13.136.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.136/Orrery-Setup-3.13.136.exe",
+      "size": 89029904,
+      "sha256": "26125d53a8f19b9665263a8f8d4be2a1bf561e9108ba9af5756e9ad1d397f8dc"
     }
   ]
 }
