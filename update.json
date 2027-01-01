@@ -1,16 +1,16 @@
 {
-  "version": "3.14.0",
-  "title": "Orrery 3.14.0",
-  "notes": "Local Q&A now retires a closed panel visit through every close path, including the Deep Space header toggle. A pending answer copy no longer leaves reopened copy controls disabled or lets a late clipboard result mark a new answer, and a pending connectivity probe is abandoned so its old reply cannot label or replace a reopened panel. Reopening auto-probes when reachability is unknown. This batch moves the app to 3.14.0 and updates the gate badge. Local model transport, questions, answers and citations are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T03:02:29Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.14.0",
-  "sha256": "425cf823b98a039741ebad1476939991d17a0f749e8bce9877be96ec6cb960ee",
+  "version": "3.14.1",
+  "title": "Orrery 3.14.1",
+  "notes": "Built-in updates now pass --force-run to the assisted NSIS installer so a silent in-place update relaunches the updated app once. The installer also includes a compatibility relaunch for already-installed builds such as 3.13.52 that launched with only /S --updated. Download verification, manifests and app data are unchanged. Automated tests and an unsigned Windows candidate installer are included; actual installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-01T07:37:35Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.14.1",
+  "sha256": "ae9d5606c9f1677f3734f54eadcf08e8abe78e96690c1cabb993780271220cd7",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.14.0.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.14.0/Orrery-Setup-3.14.0.exe",
-      "size": 89030054,
-      "sha256": "425cf823b98a039741ebad1476939991d17a0f749e8bce9877be96ec6cb960ee"
+      "name": "Orrery-Setup-3.14.1.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.14.1/Orrery-Setup-3.14.1.exe",
+      "size": 89030198,
+      "sha256": "ae9d5606c9f1677f3734f54eadcf08e8abe78e96690c1cabb993780271220cd7"
     }
   ]
 }
