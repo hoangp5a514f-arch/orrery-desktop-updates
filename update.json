@@ -1,16 +1,16 @@
 {
-  "version": "3.18.3",
-  "title": "Orrery 3.18.3",
-  "notes": "Orrery 3.18.3 adds Orrery Commons, a local-first community prototype: profiles, posts, image/video link metadata, replies, likes, bookmarks, private messages, local preference signals, pre-publish rule-based moderation, visible rejection reasons, author appeals and owner/moderator overturn-or-uphold review. Rejected posts, replies and messages remain author-only and are not delivered. This is a local-only data/UI foundation, not a deployed multi-user network service; it includes no local media upload and no trained moderation model. Automated tests and an unsigned Windows candidate installer are included; signed distribution and installed-GUI acceptance are not claimed.",
-  "publishedAt": "2027-01-01T12:19:25Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.3",
-  "sha256": "90ba87458e2c8957aaa94025deb9e49a7aeab07676938eff2172ff7e71fd81bd",
+  "version": "3.18.4",
+  "title": "Orrery 3.18.4",
+  "notes": "Orrery 3.18.4 adds opt-in regional HTTP proxy exits for the US, Japan, Russia, UK and mainland China via ORRERY_PROXY_REGIONS, with health-based fallback to the existing local-proxy/direct policy and address-redacted network status in Deep Space. It also adds a purple two-layer managed control stage: a visible outer browser stage with an Orrery-purple non-blocking virtual cursor and a hidden inner mirror-space stage in separate sandboxed partitions. Input is sent only inside Orrery-owned stage pages, never to the real OS pointer or other apps. No proxy nodes are shipped and this is not a cloud VM or arbitrary desktop takeover. Automated tests and an unsigned Windows candidate installer are included; signed distribution and installed-GUI acceptance are not claimed.",
+  "publishedAt": "2027-01-01T12:39:53Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.4",
+  "sha256": "3bb7285843b62f9ce86c3d1c3ef91dfd598fbd8b34b1c8f44d10fc5895a739ad",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.3.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.3/Orrery-Setup-3.18.3.exe",
-      "size": 89084504,
-      "sha256": "90ba87458e2c8957aaa94025deb9e49a7aeab07676938eff2172ff7e71fd81bd"
+      "name": "Orrery-Setup-3.18.4.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.4/Orrery-Setup-3.18.4.exe",
+      "size": 89091509,
+      "sha256": "3bb7285843b62f9ce86c3d1c3ef91dfd598fbd8b34b1c8f44d10fc5895a739ad"
     }
   ]
 }
