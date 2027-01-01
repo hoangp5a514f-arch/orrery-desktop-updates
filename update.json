@@ -1,16 +1,16 @@
 {
-  "version": "3.13.126",
-  "title": "Orrery 3.13.126",
-  "notes": "Collapsing the note-history panel now retires pending filtered-excerpt and revision-patch clipboard copies. Reopening the panel immediately allows fresh copies instead of inheriting an old busy lock, and a late clipboard write from the collapsed visit cannot clear or announce over a fresh copy. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T01:07:22Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.126",
-  "sha256": "ed473300e315a60fec22e76725c07b10b4ddabc9972a50d3aaaf4cd8526bb965",
+  "version": "3.13.127",
+  "title": "Orrery 3.13.127",
+  "notes": "Closing the settings panel now retires its pending profile operation visit. Reopening immediately releases the stale busy lock so the form and RSS controls are usable and fresh saves/feed edits can start, while late replies from the closed visit cannot clear fresh fields, pending saves, drafts, or announce stale success/failure toasts. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T01:12:22Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.127",
+  "sha256": "275d1b52594df4c5d32d37b590e716fa2b9b32d3968b879ec9e49c7f9be9265f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.126.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.126/Orrery-Setup-3.13.126.exe",
-      "size": 89029467,
-      "sha256": "ed473300e315a60fec22e76725c07b10b4ddabc9972a50d3aaaf4cd8526bb965"
+      "name": "Orrery-Setup-3.13.127.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.127/Orrery-Setup-3.13.127.exe",
+      "size": 89029457,
+      "sha256": "275d1b52594df4c5d32d37b590e716fa2b9b32d3968b879ec9e49c7f9be9265f"
     }
   ]
 }
