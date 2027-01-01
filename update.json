@@ -1,16 +1,16 @@
 {
-  "version": "3.13.132",
-  "title": "Orrery 3.13.132",
-  "notes": "The shared RSS/Atom text decoder now keeps an otherwise usable feed item when it contains an out-of-range or surrogate numeric character reference. Valid hex/decimal entities still decode, malformed references remain literal text, and one bad entity can no longer reject the whole source or fail the daily edition fetch. CDATA, markup stripping, links, summaries and attribution are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T01:45:41Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.132",
-  "sha256": "c7c47c095fdc86e1b664ce1e7d447375c7adaa0a84654b7064cbca455719dd33",
+  "version": "3.13.133",
+  "title": "Orrery 3.13.133",
+  "notes": "Search-result titles and snippets and the in-app page reader now decode HTML/XML entities in a single pass, recognize &apos;, keep encoded markup such as &amp;lt; literal, and preserve malformed numeric entities instead of deleting them. Public-link validation, rendered escaping, ranking, feeds and storage are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T01:52:27Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.133",
+  "sha256": "307983306275f71acd217813df1d9ac0dc52cde8865fa2ed59f10ee189c37965",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.132.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.132/Orrery-Setup-3.13.132.exe",
-      "size": 89029629,
-      "sha256": "c7c47c095fdc86e1b664ce1e7d447375c7adaa0a84654b7064cbca455719dd33"
+      "name": "Orrery-Setup-3.13.133.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.133/Orrery-Setup-3.13.133.exe",
+      "size": 89029653,
+      "sha256": "307983306275f71acd217813df1d9ac0dc52cde8865fa2ed59f10ee189c37965"
     }
   ]
 }
