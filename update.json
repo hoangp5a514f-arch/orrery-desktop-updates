@@ -1,16 +1,16 @@
 {
-  "version": "3.15.0",
-  "title": "Orrery 3.15.0",
-  "notes": "Orrery 3.15.0 adds a built-in right-side docked Chromium browser. Web links can open in an isolated docked view with its own persistent session, address bar, navigation and bounded text reading instead of a separate app window or external browser. Sandboxed content has no Node/preload access; popups, downloads and sensitive permissions are blocked. This release also includes the unreleased native-history and web-route context transfer improvements. Automated/jsdom checks and a Windows candidate installer are included; live Electron GUI and logged-in third-party site acceptance are not claimed.",
-  "publishedAt": "2027-01-01T08:48:08Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.15.0",
-  "sha256": "b64e7e7f8bc7763a074169ecba4c2a5e8d256bd50c28182a0db2ecdffa5bdbac",
+  "version": "3.16.0",
+  "title": "Orrery 3.16.0",
+  "notes": "Orrery 3.16.0 moves provider web sign-in and web-session calls to the Orrery built-in sandboxed Chromium instead of requiring a separately installed Edge or Chrome. Each provider gets a persistent isolated session partition; manual login is a visible Orrery window and background calls stay hidden, with no credential export, popup navigation or Node access. It also adds opt-in MCP history helpers: a deterministic, lossy, redacted extractive project ledger with optional read-back guidance, and local keyword/CJK-bigram history retrieval. These helpers do not call a model or change ordinary chat routing. Automated/jsdom checks and an unsigned Windows candidate installer are included; live Electron GUI, logged-in third-party site acceptance and shared cloud memory are not claimed.",
+  "publishedAt": "2027-01-01T09:09:34Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.16.0",
+  "sha256": "bea2a8bd52f6eb0b42b71e1b764fab285ad3b764b9cc69cb0b13355f216b3bfb",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.15.0.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.15.0/Orrery-Setup-3.15.0.exe",
-      "size": 89036158,
-      "sha256": "b64e7e7f8bc7763a074169ecba4c2a5e8d256bd50c28182a0db2ecdffa5bdbac"
+      "name": "Orrery-Setup-3.16.0.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.16.0/Orrery-Setup-3.16.0.exe",
+      "size": 89040837,
+      "sha256": "bea2a8bd52f6eb0b42b71e1b764fab285ad3b764b9cc69cb0b13355f216b3bfb"
     }
   ]
 }
