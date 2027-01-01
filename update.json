@@ -1,16 +1,16 @@
 {
-  "version": "3.14.1",
-  "title": "Orrery 3.14.1",
-  "notes": "Built-in updates now pass --force-run to the assisted NSIS installer so a silent in-place update relaunches the updated app once. The installer also includes a compatibility relaunch for already-installed builds such as 3.13.52 that launched with only /S --updated. Download verification, manifests and app data are unchanged. Automated tests and an unsigned Windows candidate installer are included; actual installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-01T07:37:35Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.14.1",
-  "sha256": "ae9d5606c9f1677f3734f54eadcf08e8abe78e96690c1cabb993780271220cd7",
+  "version": "3.15.0",
+  "title": "Orrery 3.15.0",
+  "notes": "Orrery 3.15.0 adds a built-in right-side docked Chromium browser. Web links can open in an isolated docked view with its own persistent session, address bar, navigation and bounded text reading instead of a separate app window or external browser. Sandboxed content has no Node/preload access; popups, downloads and sensitive permissions are blocked. This release also includes the unreleased native-history and web-route context transfer improvements. Automated/jsdom checks and a Windows candidate installer are included; live Electron GUI and logged-in third-party site acceptance are not claimed.",
+  "publishedAt": "2027-01-01T08:48:08Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.15.0",
+  "sha256": "b64e7e7f8bc7763a074169ecba4c2a5e8d256bd50c28182a0db2ecdffa5bdbac",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.14.1.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.14.1/Orrery-Setup-3.14.1.exe",
-      "size": 89030198,
-      "sha256": "ae9d5606c9f1677f3734f54eadcf08e8abe78e96690c1cabb993780271220cd7"
+      "name": "Orrery-Setup-3.15.0.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.15.0/Orrery-Setup-3.15.0.exe",
+      "size": 89036158,
+      "sha256": "b64e7e7f8bc7763a074169ecba4c2a5e8d256bd50c28182a0db2ecdffa5bdbac"
     }
   ]
 }
