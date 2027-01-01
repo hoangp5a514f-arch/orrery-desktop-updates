@@ -1,16 +1,16 @@
 {
-  "version": "3.17.0",
-  "title": "Orrery 3.17.0",
-  "notes": "Orrery 3.17.0 makes Deep Space interest cards clickable category filters, expands the built-in source catalogue to 796 routes (60 screened first-party feeds plus 736 explicitly experimental locale/topic routes), and adds 29 newly live-screened first-party feeds across multiple languages and regions. It widens search and Wikipedia language coverage to 64 languages and makes RSS fetching retry transient network failures once with bounded concurrency, while preserving attribution, source health and stale-request guards. Experimental Google News routes were unreachable from the probe network; reachability is network-dependent and not guaranteed. Automated/jsdom checks and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-01T10:39:27Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.17.0",
-  "sha256": "edc53539819f521aa197311262b32f6ccb63dd691e2daae18a456e8033b7f1cd",
+  "version": "3.18.0",
+  "title": "Orrery 3.18.0",
+  "notes": "Orrery 3.18.0 routes Deep Space feed retrieval, page reading and multi-source search through a validated loopback HTTP CONNECT tunnel when a local Clash Verge mixed port is listening. Curator headers now reach feeds, Wikimedia requests use their descriptive application identity, and bounded retries can fall back to a direct pinned connection if an optional proxy route fails. The local proxy can be selected with ORRERY_SOURCE_PROXY or disabled with off; non-loopback proxies are refused. Automated proxy, reader, curator and renderer checks plus an unsigned Windows candidate installer are included; live upstream availability remains network-dependent and installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-01T11:17:58Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.0",
+  "sha256": "d62a6b1320cdfcf06e525387852d9345348fa1e5784ac3182141bd204fb52e3c",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.17.0.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.17.0/Orrery-Setup-3.17.0.exe",
-      "size": 89063804,
-      "sha256": "edc53539819f521aa197311262b32f6ccb63dd691e2daae18a456e8033b7f1cd"
+      "name": "Orrery-Setup-3.18.0.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.0/Orrery-Setup-3.18.0.exe",
+      "size": 89065830,
+      "sha256": "d62a6b1320cdfcf06e525387852d9345348fa1e5784ac3182141bd204fb52e3c"
     }
   ]
 }
