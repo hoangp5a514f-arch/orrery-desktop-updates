@@ -1,16 +1,16 @@
 {
-  "version": "3.18.8",
-  "title": "Orrery 3.18.8",
-  "notes": "Orrery 3.18.8 repairs the built-in updater recovery path for installations where a legacy uninstaller returns non-zero. A corrected NSIS IntCmp guard now lets the installer clear leftover Orrery files in place when the installation directory is a real path rather than a drive root, preserving the existing silent relaunch flow with --updated/--force-run. Automated regression and release-build checks pass; this unsigned Windows candidate still requires real in-app update acceptance on an installed copy before claiming installed-GUI verification.",
-  "publishedAt": "2027-01-01T14:41:21Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.8",
-  "sha256": "eb06ca7a2eab71d9727296a5b13bd90ff6021fc67ef6d5554d966b567efff219",
+  "version": "3.18.9",
+  "title": "Orrery 3.18.9",
+  "notes": "Orrery 3.18.9 makes built-in update progress clearly visible. The update card now shows a numeric percentage, downloaded and total installer size, a thicker accessible progress bar, and keeps progress visible through verification and installer launch. The updater also reports received/total bytes at least every 512 KB and polls status while an install is active as a fallback to IPC events. Automated regression and release-build checks pass; this unsigned Windows candidate still requires real installed-GUI acceptance before claiming it.",
+  "publishedAt": "2027-01-01T15:20:14Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.9",
+  "sha256": "448635a03ece135b225023e4e5ff3ff243f948a719505900eb5cf974deaea4e1",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.8.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.8/Orrery-Setup-3.18.8.exe",
-      "size": 89108436,
-      "sha256": "eb06ca7a2eab71d9727296a5b13bd90ff6021fc67ef6d5554d966b567efff219"
+      "name": "Orrery-Setup-3.18.9.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.9/Orrery-Setup-3.18.9.exe",
+      "size": 89108685,
+      "sha256": "448635a03ece135b225023e4e5ff3ff243f948a719505900eb5cf974deaea4e1"
     }
   ]
 }
