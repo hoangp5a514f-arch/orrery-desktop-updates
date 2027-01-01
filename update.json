@@ -1,16 +1,16 @@
 {
-  "version": "3.13.131",
-  "title": "Orrery 3.13.131",
-  "notes": "Backup and cloud-vault actions now clear only a credential field whose value still matches the passphrase or token used by that request. A completed cloud listing or delete no longer clears the unused local backup passphrase, and a replacement passphrase or token typed while an earlier request was pending survives its completion. Submitted credentials are still cleared after use; secret handling, backend requests and privacy are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-01T01:40:55Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.131",
-  "sha256": "a109c05b1341904c156df81a374ca9e20d428b678a91ead0f3febdc76bac94ab",
+  "version": "3.13.132",
+  "title": "Orrery 3.13.132",
+  "notes": "The shared RSS/Atom text decoder now keeps an otherwise usable feed item when it contains an out-of-range or surrogate numeric character reference. Valid hex/decimal entities still decode, malformed references remain literal text, and one bad entity can no longer reject the whole source or fail the daily edition fetch. CDATA, markup stripping, links, summaries and attribution are unchanged. Automated tests and a Windows candidate installer are included; no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-01T01:45:41Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.13.132",
+  "sha256": "c7c47c095fdc86e1b664ce1e7d447375c7adaa0a84654b7064cbca455719dd33",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.13.131.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.131/Orrery-Setup-3.13.131.exe",
-      "size": 89029504,
-      "sha256": "a109c05b1341904c156df81a374ca9e20d428b678a91ead0f3febdc76bac94ab"
+      "name": "Orrery-Setup-3.13.132.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.13.132/Orrery-Setup-3.13.132.exe",
+      "size": 89029629,
+      "sha256": "c7c47c095fdc86e1b664ce1e7d447375c7adaa0a84654b7064cbca455719dd33"
     }
   ]
 }
