@@ -1,16 +1,16 @@
 {
-  "version": "3.18.27",
-  "title": "Orrery 3.18.27",
-  "notes": "Operator desktop visuals now follow the controlled external application instead of decorating Orrery itself. A standalone, click-through purple floating HUD shows Operator session state and the current step; a tight purple aurora hugs the actual external window; and a purple virtual pointer marks the real screen coordinates of clicks, scrolling, focus changes and typing. Coordinates respect display scaling, maximized windows keep the aurora on all edges, and overlay text never renders typed text, shortcuts or clipboard data. Orrery windows are excluded as targets. Automated tests and a Windows candidate installer are included; real installed-GUI verification and code signing are not claimed.",
-  "publishedAt": "2027-01-02T10:01:26Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.27",
-  "sha256": "ba3b5dc031d7f217c5ef31f33c61f785e69df31482d2238698863bb57a6591b1",
+  "version": "3.18.28",
+  "title": "Orrery 3.18.28",
+  "notes": "The Operator floating HUD is removed. The purple aurora now tracks the live geometry of the external target window, follows the real pointer while working, and hides after an action finishes or fails. Assistant replies now have copy, read-aloud, like, dislike, delete and regenerate actions; right-click menus for user and assistant messages add edit, quote, favorite, share, copy link and a More submenu for export, continue in new chat, copy link and feedback/report. Automated tests and a Windows candidate installer are included; real installed-GUI verification and code signing are not claimed.",
+  "publishedAt": "2027-01-02T11:39:22Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.28",
+  "sha256": "718e46ff8596bac786dc70f27f9dd3abbf9925c2611e39a20b10f014ec1f4c4a",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.27.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.27/Orrery-Setup-3.18.27.exe",
-      "size": 89177145,
-      "sha256": "ba3b5dc031d7f217c5ef31f33c61f785e69df31482d2238698863bb57a6591b1"
+      "name": "Orrery-Setup-3.18.28.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.28/Orrery-Setup-3.18.28.exe",
+      "size": 89182365,
+      "sha256": "718e46ff8596bac786dc70f27f9dd3abbf9925c2611e39a20b10f014ec1f4c4a"
     }
   ]
 }
