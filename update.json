@@ -1,16 +1,16 @@
 {
-  "version": "3.18.16",
-  "title": "Orrery 3.18.16",
-  "notes": "Hermes adds local reading tools: bookmarks with search, in-page find with next/previous results, zoom controls and a text-only Reader mode with font controls and copy. A delayed non-blocking status pill now appears for slow requests and clears when they settle. These are local Hermes features, not Chromium/Edge/Firefox/Safari extension parity or a mobile client. The included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T03:53:30Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.16",
-  "sha256": "5c8dc9cc0b936bde625dd06d77758a711e4f36d222b5fe8a17022d75c0baa7bd",
+  "version": "3.18.17",
+  "title": "Orrery 3.18.17",
+  "notes": "Orrery Commons is now a richer local-first Q&A and community feed: discussion/question/guide/short posts, accepted answers, reply votes, hot ordering, trending tags and creators, hero stats, expanded categories, a collapsible composer, image/video/audio/file HTTPS attachments, file cards and tag filtering. This remains a local-only metadata prototype: no remote multi-user server and no local file uploads. The included Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T04:12:59Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.17",
+  "sha256": "3c60377902b139a3ee19eb785ce60ab0216773820869ba64e7166b065bd4b822",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.16.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.16/Orrery-Setup-3.18.16.exe",
-      "size": 89126659,
-      "sha256": "5c8dc9cc0b936bde625dd06d77758a711e4f36d222b5fe8a17022d75c0baa7bd"
+      "name": "Orrery-Setup-3.18.17.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.17/Orrery-Setup-3.18.17.exe",
+      "size": 89132295,
+      "sha256": "3c60377902b139a3ee19eb785ce60ab0216773820869ba64e7166b065bd4b822"
     }
   ]
 }
