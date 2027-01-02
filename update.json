@@ -1,16 +1,16 @@
 {
-  "version": "3.18.20",
-  "title": "Orrery 3.18.20",
-  "notes": "The model picker now groups models under collapsible provider headers: the active provider starts expanded, other groups start collapsed, and search temporarily reveals matching groups. Consumer web models also receive a small Orrery text-tool protocol so they can ask the real built-in Hermes browser to open an http/https page or read its current title, URL and bounded text, then continue with the actual observation. Only Hermes open/read are exposed; shell and arbitrary OS control remain blocked. The Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T05:54:02Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.20",
-  "sha256": "03a1c233b8cddf90cd85211d28196dc588b5d605623c6ed93d937f6320a26dee",
+  "version": "3.18.21",
+  "title": "Orrery 3.18.21",
+  "notes": "Orrery Commons now supports nested replies with bounded depth and reply-to context, quoted reposts with an embedded original preview, and a local notifications centre covering replies, likes, follows, friends, messages, quotes and accepted answers. Notifications are recipient-only, private message bodies are excluded from preference learning, and bookmark lists now appear in My space. This remains a local-first community data layer and UI with no hosted multi-user service. The Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T06:09:03Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.21",
+  "sha256": "73dc8a508083f4ff5ea9450608eef9e914af9bc2ee14945691b33edda7d3e18a",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.20.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.20/Orrery-Setup-3.18.20.exe",
-      "size": 89144014,
-      "sha256": "03a1c233b8cddf90cd85211d28196dc588b5d605623c6ed93d937f6320a26dee"
+      "name": "Orrery-Setup-3.18.21.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.21/Orrery-Setup-3.18.21.exe",
+      "size": 89147107,
+      "sha256": "73dc8a508083f4ff5ea9450608eef9e914af9bc2ee14945691b33edda7d3e18a"
     }
   ]
 }
