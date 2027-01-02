@@ -1,16 +1,16 @@
 {
-  "version": "3.18.31",
-  "title": "Orrery 3.18.31",
-  "notes": "Desktop control now supports installed Start Menu app discovery and launch, bounded UI Automation metadata probing, and additional safe editing/navigation shortcuts. Plain-language app launch stays local when Operator is ON and an exact app match exists; unknown apps fall through normally and Operator OFF refuses locally without listing or launching. Cloud mirror space, protected or arbitrary custom-drawn app control, installed-GUI acceptance and code signing are not claimed. Automated tests and a Windows candidate installer are included.",
-  "publishedAt": "2027-01-02T12:43:12Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.31",
-  "sha256": "85a420e47965372b19d0793f01b169e59ef0d748fb9082a89b7a128564a35ab6",
+  "version": "3.18.32",
+  "title": "Orrery 3.18.32",
+  "notes": "Quoted user and assistant messages now attach to a separate composer preview instead of pasting Markdown, preserve the draft and persistence, and send a bounded quote separate from the typed message. Native API and web provider requests frame the quote as context; regeneration resends it. Automated tests and a Windows candidate installer are included; installed-GUI acceptance, full arbitrary-software control, a real remote cloud mirror and code signing are not claimed.",
+  "publishedAt": "2027-01-02T13:17:40Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.32",
+  "sha256": "3feb0b3a0ec8295d02b7dace04db10b2371c417779b29432405533a66da5e5a2",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.31.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.31/Orrery-Setup-3.18.31.exe",
-      "size": 89192556,
-      "sha256": "85a420e47965372b19d0793f01b169e59ef0d748fb9082a89b7a128564a35ab6"
+      "name": "Orrery-Setup-3.18.32.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.32/Orrery-Setup-3.18.32.exe",
+      "size": 89193808,
+      "sha256": "3feb0b3a0ec8295d02b7dace04db10b2371c417779b29432405533a66da5e5a2"
     }
   ]
 }
