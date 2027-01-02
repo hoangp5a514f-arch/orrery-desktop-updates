@@ -1,16 +1,16 @@
 {
-  "version": "3.18.14",
-  "title": "Orrery 3.18.14",
-  "notes": "The built-in Hermes browser now supports explicitly user-authored local userscripts managed from the dock header. Matching scripts run only in the sandboxed page, without Node access or a synthetic user gesture, and can be toggled or removed locally. This is a local userscript capability, not Chrome Web Store extension parity or a remote cloud browser service. The included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T03:18:35Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.14",
-  "sha256": "dd62febb5bbb46135c97c80f66a336e278c9b16ee26b7083182b6d007971e20a",
+  "version": "3.18.15",
+  "title": "Orrery 3.18.15",
+  "notes": "Large installer downloads now use up to four parallel resumable HTTP Range segments with independent retries and aggregate progress, falling back to one clean stream if a server ignores Range. Download timeouts now detect stalled transfers instead of aborting slow but progressing downloads, while a 30-minute safety cap remains. Full-file SHA-256 verification still gates launch, and failed parts are cleaned. Users on older builds must install this candidate once to replace their older updater. The included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T03:34:24Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.15",
+  "sha256": "00047b44ef23320c0677157e39a2354ca8681bdafbe34b97edb1234aee15524a",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.14.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.14/Orrery-Setup-3.18.14.exe",
-      "size": 89119423,
-      "sha256": "dd62febb5bbb46135c97c80f66a336e278c9b16ee26b7083182b6d007971e20a"
+      "name": "Orrery-Setup-3.18.15.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.15/Orrery-Setup-3.18.15.exe",
+      "size": 89121211,
+      "sha256": "00047b44ef23320c0677157e39a2354ca8681bdafbe34b97edb1234aee15524a"
     }
   ]
 }
