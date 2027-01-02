@@ -1,16 +1,16 @@
 {
-  "version": "3.18.9",
-  "title": "Orrery 3.18.9",
-  "notes": "Orrery 3.18.9 makes built-in update progress clearly visible. The update card now shows a numeric percentage, downloaded and total installer size, a thicker accessible progress bar, and keeps progress visible through verification and installer launch. The updater also reports received/total bytes at least every 512 KB and polls status while an install is active as a fallback to IPC events. Automated regression and release-build checks pass; this unsigned Windows candidate still requires real installed-GUI acceptance before claiming it.",
-  "publishedAt": "2027-01-01T15:20:14Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.9",
-  "sha256": "448635a03ece135b225023e4e5ff3ff243f948a719505900eb5cf974deaea4e1",
+  "version": "3.18.10",
+  "title": "Orrery 3.18.10",
+  "notes": "Orrery 3.18.10 focuses on responsiveness: view-local refreshes no longer rebuild the whole application shell or run repeated whole-page localization passes; unchanged titlebar/sidebar markup is reused; workspace navigation skips already-current rebuilds; and Commons load/mutation paths no longer trigger duplicate full forum renders. Regression coverage verifies a like no longer triggers four full forum renders and a view refresh localizes at most once. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-02T02:00:48Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.10",
+  "sha256": "bb8fccbcc078781b79e5c6ca802de14e52426d5be8bae6b9664fb6c02c8de5f2",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.9.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.9/Orrery-Setup-3.18.9.exe",
-      "size": 89108685,
-      "sha256": "448635a03ece135b225023e4e5ff3ff243f948a719505900eb5cf974deaea4e1"
+      "name": "Orrery-Setup-3.18.10.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.10/Orrery-Setup-3.18.10.exe",
+      "size": 89109148,
+      "sha256": "bb8fccbcc078781b79e5c6ca802de14e52426d5be8bae6b9664fb6c02c8de5f2"
     }
   ]
 }
