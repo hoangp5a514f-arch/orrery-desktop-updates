@@ -1,16 +1,16 @@
 {
-  "version": "3.18.22",
-  "title": "Orrery 3.18.22",
-  "notes": "Orrery Commons gains richer profiles with uploadable avatars and backgrounds, four public-text privacy modes including followers-only bio and DMs, six My-space tabs, oppose votes, public-content report categories and reviewer removal queues, plus a 16-tab creator square and expanded local media/file attachment controls. Private messages are not pre-scanned by content AI: delivery follows relationship/rate-limit/block rules and recipients can report a delivered message for human review. Preference learning still ignores private message bodies. This remains a local-first community prototype with no deployed remote multi-user service. The Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T06:48:28Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.22",
-  "sha256": "d513d71083e875957de3a7e135978a34e3458576e424d9e865b9d1e39d0bbc09",
+  "version": "3.18.23",
+  "title": "Orrery 3.18.23",
+  "notes": "Adds the Orrery Operator master switch for external Windows desktop control: it starts OFF, turning it ON requires an explicit local confirmation in the Orrery window, expires after a session TTL, and blocks desktop actions whenever OFF. External tools are allowlisted and audit records contain metadata only. Hermes web-model tools are expanded with navigation, click, type, press, scroll, find, reader, zoom and state, while external desktop tools remain gated by the master switch. Automated checks pass; real desktop verification and code signing are not claimed.",
+  "publishedAt": "2027-01-02T07:23:06Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.23",
+  "sha256": "47479a5698bc68c9a39462752527f0815e3a97b0ecc3e7be2b3901098cec1626",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.22.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.22/Orrery-Setup-3.18.22.exe",
-      "size": 89152598,
-      "sha256": "d513d71083e875957de3a7e135978a34e3458576e424d9e865b9d1e39d0bbc09"
+      "name": "Orrery-Setup-3.18.23.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.23/Orrery-Setup-3.18.23.exe",
+      "size": 89164151,
+      "sha256": "47479a5698bc68c9a39462752527f0815e3a97b0ecc3e7be2b3901098cec1626"
     }
   ]
 }
