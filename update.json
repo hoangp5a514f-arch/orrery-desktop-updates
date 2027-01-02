@@ -1,16 +1,16 @@
 {
-  "version": "3.18.23",
-  "title": "Orrery 3.18.23",
-  "notes": "Adds the Orrery Operator master switch for external Windows desktop control: it starts OFF, turning it ON requires an explicit local confirmation in the Orrery window, expires after a session TTL, and blocks desktop actions whenever OFF. External tools are allowlisted and audit records contain metadata only. Hermes web-model tools are expanded with navigation, click, type, press, scroll, find, reader, zoom and state, while external desktop tools remain gated by the master switch. Automated checks pass; real desktop verification and code signing are not claimed.",
-  "publishedAt": "2027-01-02T07:23:06Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.23",
-  "sha256": "47479a5698bc68c9a39462752527f0815e3a97b0ecc3e7be2b3901098cec1626",
+  "version": "3.18.24",
+  "title": "Orrery 3.18.24",
+  "notes": "Moves the Orrery Operator master switch onto the homepage beside the chat composer controls. It stays OFF by default, the first click only opens an explicit local confirmation, confirm sends the gated enable request, and disabling an active switch takes effect immediately. Status, busy and error states stay in sync with Deep Space, failed requests show a dismissible inline error, and the typed draft is preserved. Automated tests pass; real desktop-GUI verification and code signing are not claimed.",
+  "publishedAt": "2027-01-02T07:42:01Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.24",
+  "sha256": "85187b9144da3a189112b97b43d7c30d434731bd15ae61475eb0b34d866d711f",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.23.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.23/Orrery-Setup-3.18.23.exe",
-      "size": 89164151,
-      "sha256": "47479a5698bc68c9a39462752527f0815e3a97b0ecc3e7be2b3901098cec1626"
+      "name": "Orrery-Setup-3.18.24.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.24/Orrery-Setup-3.18.24.exe",
+      "size": 89166113,
+      "sha256": "85187b9144da3a189112b97b43d7c30d434731bd15ae61475eb0b34d866d711f"
     }
   ]
 }
