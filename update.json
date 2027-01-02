@@ -1,16 +1,16 @@
 {
-  "version": "3.18.30",
-  "title": "Orrery 3.18.30",
-  "notes": "Browser Core now supports local page capture, runtime diagnostics, permission audit, page recovery and explicit page-excerpt insertion into the active chat draft. Screenshots preview locally and can be downloaded as PNG; captured data and read excerpts stay out of page-chrome state and are never uploaded automatically. Automated tests and a Windows candidate installer are included; full image-message input across cloud models, other browser engines, installed-GUI verification and code signing are not claimed.",
-  "publishedAt": "2027-01-02T12:26:39Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.30",
-  "sha256": "ec253ffef9c1640f1c6b78adc3e2894791b33ea789844f92e7fa24a2544cbcb4",
+  "version": "3.18.31",
+  "title": "Orrery 3.18.31",
+  "notes": "Desktop control now supports installed Start Menu app discovery and launch, bounded UI Automation metadata probing, and additional safe editing/navigation shortcuts. Plain-language app launch stays local when Operator is ON and an exact app match exists; unknown apps fall through normally and Operator OFF refuses locally without listing or launching. Cloud mirror space, protected or arbitrary custom-drawn app control, installed-GUI acceptance and code signing are not claimed. Automated tests and a Windows candidate installer are included.",
+  "publishedAt": "2027-01-02T12:43:12Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.31",
+  "sha256": "85a420e47965372b19d0793f01b169e59ef0d748fb9082a89b7a128564a35ab6",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.30.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.30/Orrery-Setup-3.18.30.exe",
-      "size": 89190045,
-      "sha256": "ec253ffef9c1640f1c6b78adc3e2894791b33ea789844f92e7fa24a2544cbcb4"
+      "name": "Orrery-Setup-3.18.31.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.31/Orrery-Setup-3.18.31.exe",
+      "size": 89192556,
+      "sha256": "85a420e47965372b19d0793f01b169e59ef0d748fb9082a89b7a128564a35ab6"
     }
   ]
 }
