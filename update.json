@@ -1,16 +1,16 @@
 {
-  "version": "3.18.24",
-  "title": "Orrery 3.18.24",
-  "notes": "Moves the Orrery Operator master switch onto the homepage beside the chat composer controls. It stays OFF by default, the first click only opens an explicit local confirmation, confirm sends the gated enable request, and disabling an active switch takes effect immediately. Status, busy and error states stay in sync with Deep Space, failed requests show a dismissible inline error, and the typed draft is preserved. Automated tests pass; real desktop-GUI verification and code signing are not claimed.",
-  "publishedAt": "2027-01-02T07:42:01Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.24",
-  "sha256": "85187b9144da3a189112b97b43d7c30d434731bd15ae61475eb0b34d866d711f",
+  "version": "3.18.25",
+  "title": "Orrery 3.18.25",
+  "notes": "Fixes web-model tool calls when a consumer site strips or renders the private orrery-tool fence: both fenced and rendered code blocks are recognized, bounded and executed through the existing Hermes/Operator allowlist, while private tool markup is removed from visible bubbles, copied text and saved web transcripts. Web chat now supports the opt-in local context compressor, and the renderer hides legacy raw tool blocks. Also adds a titlebar Back button with Alt+Left history across workspaces/conversations/Models tabs, clearer control-stage URL validation and Orrery blue-violet stage styling, and removes a duplicate community sign-in notice. Automated tests pass; real installed-GUI verification and code signing are not claimed.",
+  "publishedAt": "2027-01-02T09:09:02Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.25",
+  "sha256": "47611d617d3be378c5a2e41f7c35aa5d080701135db61c82be39f157f02d39c3",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.24.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.24/Orrery-Setup-3.18.24.exe",
-      "size": 89166113,
-      "sha256": "85187b9144da3a189112b97b43d7c30d434731bd15ae61475eb0b34d866d711f"
+      "name": "Orrery-Setup-3.18.25.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.25/Orrery-Setup-3.18.25.exe",
+      "size": 89168499,
+      "sha256": "47611d617d3be378c5a2e41f7c35aa5d080701135db61c82be39f157f02d39c3"
     }
   ]
 }
