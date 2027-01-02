@@ -1,16 +1,16 @@
 {
-  "version": "3.18.11",
-  "title": "Orrery 3.18.11",
-  "notes": "Orrery 3.18.11 reuses unchanged main-view markup during status refreshes, avoiding repeated DOM reparsing while explicitly invalidating the cache for direct chat, boot and offline views. The update centre now explains that each user approves updates for their own installation; only publishing a release requires maintainer permission. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-02T02:09:23Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.11",
-  "sha256": "b7d622cda324bc0bc1394214c476af6dd4bed511f4dd622fbfbb0ae9eed421bc",
+  "version": "3.18.12",
+  "title": "Orrery 3.18.12",
+  "notes": "Project Memory can now dispatch its redacted handoff through Orrery’s own hidden built-in browser to a connected web provider with an explicit two-click confirmation and live progress. The reply is appended to the project, the target sync marker advances, and up-to-date delta dispatches are skipped; local project files are never uploaded. Automated tests and an unsigned Windows candidate installer are included; no remote cloud VM and no installed-GUI acceptance are claimed.",
+  "publishedAt": "2027-01-02T02:37:38Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.12",
+  "sha256": "1443df0fe1a1c7d6391b8c857c756ca4c5fc9b2529b28d793b3ac531e6bf2f42",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.11.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.11/Orrery-Setup-3.18.11.exe",
-      "size": 89109316,
-      "sha256": "b7d622cda324bc0bc1394214c476af6dd4bed511f4dd622fbfbb0ae9eed421bc"
+      "name": "Orrery-Setup-3.18.12.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.12/Orrery-Setup-3.18.12.exe",
+      "size": 89112049,
+      "sha256": "1443df0fe1a1c7d6391b8c857c756ca4c5fc9b2529b28d793b3ac531e6bf2f42"
     }
   ]
 }
