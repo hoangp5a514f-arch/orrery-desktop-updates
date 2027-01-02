@@ -1,16 +1,16 @@
 {
-  "version": "3.18.17",
-  "title": "Orrery 3.18.17",
-  "notes": "Orrery Commons is now a richer local-first Q&A and community feed: discussion/question/guide/short posts, accepted answers, reply votes, hot ordering, trending tags and creators, hero stats, expanded categories, a collapsible composer, image/video/audio/file HTTPS attachments, file cards and tag filtering. This remains a local-only metadata prototype: no remote multi-user server and no local file uploads. The included Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T04:12:59Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.17",
-  "sha256": "3c60377902b139a3ee19eb785ce60ab0216773820869ba64e7166b065bd4b822",
+  "version": "3.18.18",
+  "title": "Orrery 3.18.18",
+  "notes": "Orrery Browser Core now separates browser engines from the bundled WebContentsView adapter. A truthful capability matrix reports what Chromium currently supports, the Hermes tools panel shows the active engine and lets you request another bundled engine, and unavailable Gecko/WebKit choices are clearly labelled rather than pretending to work. Engine-level fallback is explicit and page errors stay on the current engine. Only Chromium is bundled in this build; Gecko/WebKit adapters remain future engine packs. The included Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T04:59:48Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.18",
+  "sha256": "f4b90bcaea7d51a8130df1e4793b2a7a180bec5c841b90a5d8bf6f3716690139",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.17.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.17/Orrery-Setup-3.18.17.exe",
-      "size": 89132295,
-      "sha256": "3c60377902b139a3ee19eb785ce60ab0216773820869ba64e7166b065bd4b822"
+      "name": "Orrery-Setup-3.18.18.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.18/Orrery-Setup-3.18.18.exe",
+      "size": 89135858,
+      "sha256": "f4b90bcaea7d51a8130df1e4793b2a7a180bec5c841b90a5d8bf6f3716690139"
     }
   ]
 }
