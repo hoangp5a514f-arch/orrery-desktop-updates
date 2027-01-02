@@ -1,16 +1,16 @@
 {
-  "version": "3.18.12",
-  "title": "Orrery 3.18.12",
-  "notes": "Project Memory can now dispatch its redacted handoff through Orrery’s own hidden built-in browser to a connected web provider with an explicit two-click confirmation and live progress. The reply is appended to the project, the target sync marker advances, and up-to-date delta dispatches are skipped; local project files are never uploaded. Automated tests and an unsigned Windows candidate installer are included; no remote cloud VM and no installed-GUI acceptance are claimed.",
-  "publishedAt": "2027-01-02T02:37:38Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.12",
-  "sha256": "1443df0fe1a1c7d6391b8c857c756ca4c5fc9b2529b28d793b3ac531e6bf2f42",
+  "version": "3.18.13",
+  "title": "Orrery 3.18.13",
+  "notes": "The built-in updater now retries transient manifest and installer failures, resumes interrupted downloads with Range, verifies size and SHA-256, falls back to direct connections when a configured proxy is unavailable, and maps network failures to clear retryable messages. The update centre offers a retry-download control after a failed install. Automated tests include real local HTTP retry and resume checks; the included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T02:59:32Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.13",
+  "sha256": "fe30fe7cba886ae4c875f4513db4f4207c9ad2e05a308f33b9fa9d898e04221d",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.12.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.12/Orrery-Setup-3.18.12.exe",
-      "size": 89112049,
-      "sha256": "1443df0fe1a1c7d6391b8c857c756ca4c5fc9b2529b28d793b3ac531e6bf2f42"
+      "name": "Orrery-Setup-3.18.13.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.13/Orrery-Setup-3.18.13.exe",
+      "size": 89115054,
+      "sha256": "fe30fe7cba886ae4c875f4513db4f4207c9ad2e05a308f33b9fa9d898e04221d"
     }
   ]
 }
