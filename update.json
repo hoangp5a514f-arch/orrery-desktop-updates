@@ -1,16 +1,16 @@
 {
-  "version": "3.18.13",
-  "title": "Orrery 3.18.13",
-  "notes": "The built-in updater now retries transient manifest and installer failures, resumes interrupted downloads with Range, verifies size and SHA-256, falls back to direct connections when a configured proxy is unavailable, and maps network failures to clear retryable messages. The update centre offers a retry-download control after a failed install. Automated tests include real local HTTP retry and resume checks; the included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T02:59:32Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.13",
-  "sha256": "fe30fe7cba886ae4c875f4513db4f4207c9ad2e05a308f33b9fa9d898e04221d",
+  "version": "3.18.14",
+  "title": "Orrery 3.18.14",
+  "notes": "The built-in Hermes browser now supports explicitly user-authored local userscripts managed from the dock header. Matching scripts run only in the sandboxed page, without Node access or a synthetic user gesture, and can be toggled or removed locally. This is a local userscript capability, not Chrome Web Store extension parity or a remote cloud browser service. The included Windows candidate installer remains unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T03:18:35Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.14",
+  "sha256": "dd62febb5bbb46135c97c80f66a336e278c9b16ee26b7083182b6d007971e20a",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.13.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.13/Orrery-Setup-3.18.13.exe",
-      "size": 89115054,
-      "sha256": "fe30fe7cba886ae4c875f4513db4f4207c9ad2e05a308f33b9fa9d898e04221d"
+      "name": "Orrery-Setup-3.18.14.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.14/Orrery-Setup-3.18.14.exe",
+      "size": 89119423,
+      "sha256": "dd62febb5bbb46135c97c80f66a336e278c9b16ee26b7083182b6d007971e20a"
     }
   ]
 }
