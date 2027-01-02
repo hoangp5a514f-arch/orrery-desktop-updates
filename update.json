@@ -1,16 +1,16 @@
 {
-  "version": "3.18.19",
-  "title": "Orrery 3.18.19",
-  "notes": "Updater progress is now strictly monotonic across retries and fallback streams, so the bar, percentage and byte counter cannot jump backwards. Orrery Commons adds a separate community login with scrypt-hashed passcodes, working shell-wide community actions, collapsible categories, top search, direct local file/image/video/audio attachments in posts, replies and messages, and local image resizing to keep snapshots fast. The Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
-  "publishedAt": "2027-01-02T05:30:08Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.19",
-  "sha256": "6c6c131ef550a22e459df1a4150c46e77d4683cc5f12c9520ef4880fd94c2b8e",
+  "version": "3.18.20",
+  "title": "Orrery 3.18.20",
+  "notes": "The model picker now groups models under collapsible provider headers: the active provider starts expanded, other groups start collapsed, and search temporarily reveals matching groups. Consumer web models also receive a small Orrery text-tool protocol so they can ask the real built-in Hermes browser to open an http/https page or read its current title, URL and bounded text, then continue with the actual observation. Only Hermes open/read are exposed; shell and arbitrary OS control remain blocked. The Windows candidate installer is unsigned and no installed-GUI acceptance is claimed.",
+  "publishedAt": "2027-01-02T05:54:02Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.20",
+  "sha256": "03a1c233b8cddf90cd85211d28196dc588b5d605623c6ed93d937f6320a26dee",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.19.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.19/Orrery-Setup-3.18.19.exe",
-      "size": 89141324,
-      "sha256": "6c6c131ef550a22e459df1a4150c46e77d4683cc5f12c9520ef4880fd94c2b8e"
+      "name": "Orrery-Setup-3.18.20.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.20/Orrery-Setup-3.18.20.exe",
+      "size": 89144014,
+      "sha256": "03a1c233b8cddf90cd85211d28196dc588b5d605623c6ed93d937f6320a26dee"
     }
   ]
 }
