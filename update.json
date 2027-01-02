@@ -1,16 +1,16 @@
 {
-  "version": "3.18.10",
-  "title": "Orrery 3.18.10",
-  "notes": "Orrery 3.18.10 focuses on responsiveness: view-local refreshes no longer rebuild the whole application shell or run repeated whole-page localization passes; unchanged titlebar/sidebar markup is reused; workspace navigation skips already-current rebuilds; and Commons load/mutation paths no longer trigger duplicate full forum renders. Regression coverage verifies a like no longer triggers four full forum renders and a view refresh localizes at most once. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
-  "publishedAt": "2027-01-02T02:00:48Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.10",
-  "sha256": "bb8fccbcc078781b79e5c6ca802de14e52426d5be8bae6b9664fb6c02c8de5f2",
+  "version": "3.18.11",
+  "title": "Orrery 3.18.11",
+  "notes": "Orrery 3.18.11 reuses unchanged main-view markup during status refreshes, avoiding repeated DOM reparsing while explicitly invalidating the cache for direct chat, boot and offline views. The update centre now explains that each user approves updates for their own installation; only publishing a release requires maintainer permission. Automated tests and an unsigned Windows candidate installer are included; installed-GUI acceptance is not claimed.",
+  "publishedAt": "2027-01-02T02:09:23Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.11",
+  "sha256": "b7d622cda324bc0bc1394214c476af6dd4bed511f4dd622fbfbb0ae9eed421bc",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.10.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.10/Orrery-Setup-3.18.10.exe",
-      "size": 89109148,
-      "sha256": "bb8fccbcc078781b79e5c6ca802de14e52426d5be8bae6b9664fb6c02c8de5f2"
+      "name": "Orrery-Setup-3.18.11.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.11/Orrery-Setup-3.18.11.exe",
+      "size": 89109316,
+      "sha256": "b7d622cda324bc0bc1394214c476af6dd4bed511f4dd622fbfbb0ae9eed421bc"
     }
   ]
 }
