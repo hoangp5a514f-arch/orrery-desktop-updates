@@ -1,16 +1,16 @@
 {
-  "version": "3.18.29",
-  "title": "Orrery 3.18.29",
-  "notes": "Aster now unifies local preference learning and Operator control. Chat like, dislike, favorite and report feedback feeds a local preference AI using hashed coarse-grained reply features, without uploading raw reply text. Preference adaptation stays subordinate to the explicit Operator switch, confirmation and audit rules, and cannot expand permissions or change safety policy. Added redacted, opt-in local memory with search, delete, clear and forget hooks, exposed through the local MCP server only when configured. Automated tests and a Windows candidate installer are included; installed-GUI verification and code signing are not claimed.",
-  "publishedAt": "2027-01-02T12:08:14Z",
-  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.29",
-  "sha256": "035d40cf3060cd2864edd49bdd8f8e3aa3e862cde074cff9cdba8a95222bf25f",
+  "version": "3.18.30",
+  "title": "Orrery 3.18.30",
+  "notes": "Browser Core now supports local page capture, runtime diagnostics, permission audit, page recovery and explicit page-excerpt insertion into the active chat draft. Screenshots preview locally and can be downloaded as PNG; captured data and read excerpts stay out of page-chrome state and are never uploaded automatically. Automated tests and a Windows candidate installer are included; full image-message input across cloud models, other browser engines, installed-GUI verification and code signing are not claimed.",
+  "publishedAt": "2027-01-02T12:26:39Z",
+  "pageUrl": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/tag/v3.18.30",
+  "sha256": "ec253ffef9c1640f1c6b78adc3e2894791b33ea789844f92e7fa24a2544cbcb4",
   "downloads": [
     {
-      "name": "Orrery-Setup-3.18.29.exe",
-      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.29/Orrery-Setup-3.18.29.exe",
-      "size": 89187328,
-      "sha256": "035d40cf3060cd2864edd49bdd8f8e3aa3e862cde074cff9cdba8a95222bf25f"
+      "name": "Orrery-Setup-3.18.30.exe",
+      "url": "https://github.com/hoangp5a514f-arch/orrery-desktop-updates/releases/download/v3.18.30/Orrery-Setup-3.18.30.exe",
+      "size": 89190045,
+      "sha256": "ec253ffef9c1640f1c6b78adc3e2894791b33ea789844f92e7fa24a2544cbcb4"
     }
   ]
 }
